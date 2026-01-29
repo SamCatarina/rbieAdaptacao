@@ -1,0 +1,3305 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{arshad2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=081e1cc6eff7ece95dc5d1788f480213}{%
+           family={Arshad},
+           familyi={A\bibinitperiod},
+           given={Aleena},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59c420b171011ed10e91806d47e7936}{%
+           family={Arshad},
+           familyi={A\bibinitperiod},
+           given={Arooj},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{fullhash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{bibnamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authorbibnamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authornamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authorfullhash}{bfe9986e7290bd4541955271ec2bed89}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Professional \& Applied Psychology}
+      \field{note}{Accepted 28 September 2024}
+      \field{number}{4}
+      \field{title}{Navigating Educational Pathways: How Collectivistic Cultural Norms Shape Educational Choices in College Students}
+      \field{volume}{5}
+      \field{year}{2024}
+      \field{pages}{697\bibrangedash 710}
+      \range{pages}{14}
+      \verb{doi}
+      \verb https://doi.org/10.52053/jpap.v5i4.317
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+    \endentry
+    \entry{bohrnstedt2024}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=10237a129e0c6478de3db3ba84c77bf1}{%
+           family={Bohrnstedt},
+           familyi={B\bibinitperiod},
+           given={George\bibnamedelima W.},
+           giveni={G\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7bdb2a27119a30bf0e5e47eab570f924}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Jizhi},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6eeb66ec000afb82380226699a5a67c6}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Mengyi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f97532824aedffe6c120da81380bcb6}{%
+           family={Ikoma},
+           familyi={I\bibinitperiod},
+           given={Sakiko},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0fb162f8a15ee72d8bf7d3533673236d}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Bitnara\bibnamedelima Jasmine},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bb491d82a3527dd8ae36654cac7aa8a0}{%
+           family={Broer},
+           familyi={B\bibinitperiod},
+           given={Markus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e3edf9d9c705d7a0ee68d4344ab0590b}
+      \strng{fullhash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{bibnamehash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{authorbibnamehash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{authornamehash}{e3edf9d9c705d7a0ee68d4344ab0590b}
+      \strng{authorfullhash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AERA Open}
+      \field{number}{1}
+      \field{title}{Mathematics Motivation and Mathematics Performance: Does Gender Play a Role?}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 17}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1177/23328584241298272
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1177/23328584241298272
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1177/23328584241298272
+      \endverb
+    \endentry
+    \entry{inep2023}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=aa43becf0d21463be7540bf3b40bf243}{%
+           family={Brasil},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep)}%
+      }
+      \list{location}{1}{%
+        {Brasília, DF}%
+      }
+      \strng{namehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{bibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorbibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authornamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Censo da Educação Superior 2023: notas estatísticas}
+      \field{type}{Relatório técnico}
+      \field{year}{2024}
+    \endentry
+    \entry{breiman2001_random_forests}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Kluwer Academic Publishers}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://link.springer.com/article/10.1023/A:1010933404324}}
+      \field{journaltitle}{Machine Learning}
+      \field{note}{Official publication; PDF attached in this work}
+      \field{number}{1}
+      \field{title}{Random Forests}
+      \field{volume}{45}
+      \field{year}{2001}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+    \endentry
+    \entry{oliveira2023}{article}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=76be333646fe530956fb71eaf9a8325f}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Ana\bibnamedelimb Luíza\bibnamedelima Matos},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=1,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{fullhash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{bibnamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authorbibnamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authornamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authorfullhash}{76be333646fe530956fb71eaf9a8325f}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Avaliação (Campinas)}
+      \field{note}{Aprovado em: 13 de novembro de 2020}
+      \field{number}{1}
+      \field{title}{Perfil dos estudantes de graduação entre 2001 e 2015: uma revisão}
+      \field{volume}{26}
+      \field{year}{2021}
+      \field{pages}{237\bibrangedash 252}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1590/S1414-40772021000100013
+      \endverb
+    \endentry
+    \entry{oliveira2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=e88c8c929564a3467f46ca8016d9f05b}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Pamella\bibnamedelimb Letícia\bibnamedelima Silva},
+           giveni={P\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=1,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=2d1d333fdfee999bee3f5281403e94b5}{%
+           family={Rodrigues},
+           familyi={R\bibinitperiod},
+           given={Rodrigo\bibnamedelima Lins},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c54f09cdfd1aec08da50830b40e34fab}{%
+           family={Ramos},
+           familyi={R\bibinitperiod},
+           given={Jorge\bibnamedelimb Luis\bibnamedelima Cavalcanti},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5cca9de5b3706df8fd39d5eb69b63b4}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={João\bibnamedelimb Carlos\bibnamedelima Sedraz},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3934f35592bafc19ef0ceaf9ed62fdbe}
+      \strng{fullhash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{bibnamehash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{authorbibnamehash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{authornamehash}{3934f35592bafc19ef0ceaf9ed62fdbe}
+      \strng{authorfullhash}{172511189b3f74d674acdab7f0c9d842}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Brasileira de Informática na Educação}
+      \field{note}{Published: 13/Feb/2022}
+      \field{title}{Identificação de Pesquisas e Análise de Algoritmos de Clusterização para a Descoberta de Perfis de Engajamento}
+      \field{volume}{30}
+      \field{year}{2022}
+      \field{pages}{01\bibrangedash 19}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.5753/rbie.2022.2508
+      \endverb
+    \endentry
+    \entry{menezes2021}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=82e72edf1a2fdbdbb7d940259ab54d15}{%
+           family={Oliveira\bibnamedelima Menezes},
+           familyi={O\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Suzy\bibnamedelima Kamylla},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=d91868c0bd315c6999895362fffb9c29}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Mario\bibnamedelimb Diego\bibnamedelima Ferreira},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0,
+           prefix={dos},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{88b36073436d0498d849d960d6d99277}
+      \strng{fullhash}{88b36073436d0498d849d960d6d99277}
+      \strng{bibnamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authorbibnamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authornamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authorfullhash}{88b36073436d0498d849d960d6d99277}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Brasileira de Informática na Educação}
+      \field{title}{Gender in Computer Education in Brazil and the Entry of Girls into the Area - A Systematic Review of Literature}
+      \field{volume}{29}
+      \field{year}{2021}
+      \field{pages}{456\bibrangedash 484}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.5753/RBIE.2021.29.0.456
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5753/RBIE.2021.29.0.456
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5753/RBIE.2021.29.0.456
+      \endverb
+    \endentry
+    \entry{dulce2022}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=164611c267f42ea6722796a30d7f61a1}{%
+           family={Dulce-Salcedo},
+           familyi={D\bibinithyphendelim S\bibinitperiod},
+           given={Olga\bibnamedelima Victoria},
+           giveni={O\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99bcd71fd02d296ffaedb503c8d3fb89}{%
+           family={Maldonado},
+           familyi={M\bibinitperiod},
+           given={Darío},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38037a08c70464bcef629d4536eb28de}{%
+           family={Sánchez},
+           familyi={S\bibinitperiod},
+           given={Fabio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{efed8dfe553201ab6e6aacc5dccc163c}
+      \strng{fullhash}{a5e98223451614631379431f0af0abd7}
+      \strng{bibnamehash}{a5e98223451614631379431f0af0abd7}
+      \strng{authorbibnamehash}{a5e98223451614631379431f0af0abd7}
+      \strng{authornamehash}{efed8dfe553201ab6e6aacc5dccc163c}
+      \strng{authorfullhash}{a5e98223451614631379431f0af0abd7}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Educational Development}
+      \field{title}{Is the proportion of female STEM teachers in secondary education related to women’s enrollment in tertiary education STEM programs?}
+      \field{volume}{91}
+      \field{year}{2022}
+      \field{pages}{102591}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ijedudev.2022.102591
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.ijedudev.2022.102591
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.ijedudev.2022.102591
+      \endverb
+    \endentry
+    \entry{elvirazorzo2025}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9083e2442736134f585bea2159c09913}{%
+           family={Elvira-Zorzo},
+           familyi={E\bibinithyphendelim Z\bibinitperiod},
+           given={María\bibnamedelima Natividad},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4a33dcc4cbc9f9326c6d7aca76964a51}{%
+           family={Gandarillas},
+           familyi={G\bibinitperiod},
+           given={Miguel\bibnamedelima Ángel},
+           giveni={M\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e42f50229a5750bf6be795480484de10}{%
+           family={Martí-González},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Mariacarla},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{04e654420ff55ba14d96af3d591a1c4a}
+      \strng{fullhash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{bibnamehash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{authorbibnamehash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{authornamehash}{04e654420ff55ba14d96af3d591a1c4a}
+      \strng{authorfullhash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Social Sciences}
+      \field{number}{2}
+      \field{title}{Psychosocial Differences Between Female and Male Students in Learning Patterns and Mental Health-Related Indicators in STEM vs. Non-STEM Fields}
+      \field{volume}{14}
+      \field{year}{2025}
+      \field{pages}{71}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/socsci14020071
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3390/socsci14020071
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3390/socsci14020071
+      \endverb
+    \endentry
+    \entry{emran2020}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=306102ca07d62f75cad9020198d12934}{%
+           family={Emran},
+           familyi={E\bibinitperiod},
+           given={Ameer},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ee1c21176d960198c9016f5e16a1ba8}{%
+           family={Spektor-Levy},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={Ornit},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f1212ea7283534837effc38af4c4843}{%
+           family={Tal},
+           familyi={T\bibinitperiod},
+           given={Ofra\bibnamedelima Paz},
+           giveni={O\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ff84501250f1e31089e5553922af28e5}{%
+           family={Assaraf},
+           familyi={A\bibinitperiod},
+           given={Orit\bibnamedelimb Ben\bibnamedelima Zvi},
+           giveni={O\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{727fe0fcfa3acd37e860c77609aafcb3}
+      \strng{fullhash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{bibnamehash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{authorbibnamehash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{authornamehash}{727fe0fcfa3acd37e860c77609aafcb3}
+      \strng{authorfullhash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science \& Education}
+      \field{title}{Understanding Students’ Perceptions of the Nature of Science in the Context of Their Gender and Their Parents’ Occupation}
+      \field{volume}{29}
+      \field{year}{2020}
+      \field{pages}{237\bibrangedash 261}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1007/s11191-020-00103-z
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11191-020-00103-z
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11191-020-00103-z
+      \endverb
+    \endentry
+    \entry{edps_xai}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b92ff15057fb0eaa3233c2c5ad151e13}{%
+           family={{European Data Protection Supervisor}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{fullhash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{bibnamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authorbibnamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authornamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authorfullhash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://edps.europa.eu}}
+      \field{note}{Placeholder entry — replace with the authoritative reference/URL}
+      \field{title}{EDPS TechDispatch on Explainable Artificial Intelligence}
+      \field{year}{2021}
+    \endentry
+    \entry{feige2025}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=80f119060eb28cc78f90cd5423464d64}{%
+           family={Feige},
+           familyi={F\bibinitperiod},
+           given={Paulina},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0436fa280424cd3c6c6d468113ae3e3c}{%
+           family={Watermann},
+           familyi={W\bibinitperiod},
+           given={Rainer},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=89a5d1e5d36fc243d132a31001403e5d}{%
+           family={Simpkins},
+           familyi={S\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=227361cde254f599b973acc5752060ad}{%
+           family={Eccles},
+           familyi={E\bibinitperiod},
+           given={Jacquelynne\bibnamedelima Sue},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59f0e50b059592982d5b865db3d4cad6}{%
+           family={Oppermann},
+           familyi={O\bibinitperiod},
+           given={Elisa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6bfa94a78566ebf9ef0e8c289286f477}
+      \strng{fullhash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{bibnamehash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{authorbibnamehash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{authornamehash}{6bfa94a78566ebf9ef0e8c289286f477}
+      \strng{authorfullhash}{c0c61faa34285649375ac232b4b981aa}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PLOS ONE}
+      \field{number}{2}
+      \field{title}{Impact of mothers’ and fathers’ math self-concept of ability, child-specific beliefs and behaviors on girls’ and boys’ math self-concept of ability}
+      \field{volume}{20}
+      \field{year}{2025}
+      \field{pages}{e0317837}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1371/journal.pone.0317837
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1371/journal.pone.0317837
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1371/journal.pone.0317837
+      \endverb
+    \endentry
+    \entry{gencel2025}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=a0ef9e922e76d8bfe57d78b4c891962f}{%
+           family={Gencel-Augusto},
+           familyi={G\bibinithyphendelim A\bibinitperiod},
+           given={Jovanka},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d49de55074e9c266d62e1d6df6a392c9}{%
+           family={Minaya},
+           familyi={M\bibinitperiod},
+           given={Natasha\bibnamedelima J.},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b24c9055abb7c55e6f45d59b3ee8b0f7}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Daniel\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bed072cddc55194860a5f645a8328b61}{%
+           family={Grandis},
+           familyi={G\bibinitperiod},
+           given={Jennifer\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{30b6763edd41b9b0348581028878db58}
+      \strng{fullhash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{bibnamehash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{authorbibnamehash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{authornamehash}{30b6763edd41b9b0348581028878db58}
+      \strng{authorfullhash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{CA: A Cancer Journal for Clinicians}
+      \field{note}{Accepted 15 October 2024}
+      \field{number}{1}
+      \field{title}{Underrepresentation of Hispanic women in science, technology, engineering, mathematics, and medicine}
+      \field{volume}{75}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 20}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.3322/caac.21875
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3322/caac.21875
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3322/caac.21875
+      \endverb
+    \endentry
+    \entry{han2011datamining}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7cacfe272c4d395c979d6aecd2f5ec9c}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Jiawei},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=795a5b818011e939f0720e02f58fc3b7}{%
+           family={Kamber},
+           familyi={K\bibinitperiod},
+           given={Micheline},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=56af930e1f5e2c9a791b71e7b347c0ba}{%
+           family={Pei},
+           familyi={P\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Morgan Kaufmann}%
+      }
+      \strng{namehash}{98470ec376276ab821f0f5c1661aaa94}
+      \strng{fullhash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{bibnamehash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{authorbibnamehash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{authornamehash}{98470ec376276ab821f0f5c1661aaa94}
+      \strng{authorfullhash}{0220571bc54b6a49e24235f35ac40f4d}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{title}{Data Mining: Concepts and Techniques}
+      \field{year}{2011}
+    \endentry
+    \entry{hsieh2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2c45b10c48b54ec327b6f667b5ac906d}{%
+           family={Hsieh},
+           familyi={H\bibinitperiod},
+           given={Tzu-Ying},
+           giveni={T\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=33fb72e1728d8d323c4ccf1c43bbe53c}{%
+           family={Simpkins},
+           familyi={S\bibinitperiod},
+           given={Sandra\bibnamedelima D.},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db109d312d20075bdc66a16319b71314}
+      \strng{fullhash}{db109d312d20075bdc66a16319b71314}
+      \strng{bibnamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authorbibnamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authornamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authorfullhash}{db109d312d20075bdc66a16319b71314}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Adolescence}
+      \field{number}{5}
+      \field{title}{Longitudinal associations between parent degree/occupation, parent support, and adolescent motivational beliefs in STEM}
+      \field{volume}{94}
+      \field{year}{2022}
+      \field{pages}{728\bibrangedash 747}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1002/jad.12059
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1002/jad.12059
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1002/jad.12059
+      \endverb
+    \endentry
+    \entry{guimaraes2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=f297038966618e6a02cd642798b9a34d}{%
+           family={Junior},
+           familyi={J\bibinitperiod},
+           given={José\bibnamedelimb Carlos\bibnamedelima Guimarães},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b4446deec0fc5e7006d9b3b0ca5d126}{%
+           family={Nascimento},
+           familyi={N\bibinitperiod},
+           given={Isidro\bibnamedelimb José\bibnamedelimb Bezerra\bibnamedelimb Maciel\bibnamedelima Fortaleza},
+           giveni={I\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0,
+           prefix={do},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=e5487326df2bb0a9f39323664d067c0d}{%
+           family={Polak},
+           familyi={P\bibinitperiod},
+           given={Avanilde},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=813b0ceeb8919e4560ebeaf9623ccfc2}{%
+           family={Chagas},
+           familyi={C\bibinitperiod},
+           given={Leandro\bibnamedelima Pereira},
+           giveni={L\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c21f806eea91387128d4c79adc6403ea}
+      \strng{fullhash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{bibnamehash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{authorbibnamehash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{authornamehash}{c21f806eea91387128d4c79adc6403ea}
+      \strng{authorfullhash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Contemporânea}
+      \field{note}{Accepted 08/08/2023}
+      \field{number}{8}
+      \field{title}{ANÁLISE DE DADOS EDUCACIONAIS: COMO A TECNOLOGIA PODE SER USADA PARA OBTER INSIGHTS SOBRE O DESEMPENHO DOS ALUNOS}
+      \field{volume}{3}
+      \field{year}{2023}
+      \field{pages}{11056\bibrangedash 11072}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.56083/RCV3N8-061
+      \endverb
+    \endentry
+    \entry{lundberg2020_treeexplainer}{article}{}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=2a1075150e1e1dad8127b019f7ca9031}{%
+           family={Lundberg},
+           familyi={L\bibinitperiod},
+           given={Scott\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9da6a69061a4f38a67b6d8e4df7830d}{%
+           family={Erion},
+           familyi={E\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e968c15e23ad11d49032806ba28ac4ad}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Hugh},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7cfb157fbe03f5c41bee2e189420421b}{%
+           family={DeGrave},
+           familyi={D\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=483c343e0e18809254224720554864bc}{%
+           family={Prutkin},
+           familyi={P\bibinitperiod},
+           given={Jordan\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0e0a40efd36e7c981cbdcf5a76318b2d}{%
+           family={Nair},
+           familyi={N\bibinitperiod},
+           given={Bala},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7b3ee30963aac93564381f6ef899797}{%
+           family={Katz},
+           familyi={K\bibinitperiod},
+           given={Ronit},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32f7c8078f500c4f5fc83309f1238c4f}{%
+           family={Himmelfarb},
+           familyi={H\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51647a8209fa0dc179d77e66788d6b9b}{%
+           family={Bansal},
+           familyi={B\bibinitperiod},
+           given={Nisha},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee964079d93879aaef2382a5fff343d3}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Su-In},
+           giveni={S\bibinithyphendelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{fullhash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{bibnamehash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{authorbibnamehash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{authornamehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{authorfullhash}{a32adcaa746e209abf23c3d5d783b140}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1038/s42256-019-0138-9}}
+      \field{journaltitle}{Nature Machine Intelligence}
+      \field{note}{Open access}
+      \field{number}{1}
+      \field{title}{From local explanations to global understanding with explainable AI for trees}
+      \field{volume}{2}
+      \field{year}{2020}
+      \field{pages}{56\bibrangedash 67}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s42256-019-0138-9
+      \endverb
+    \endentry
+    \entry{martins2021}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=309900575d68c89bb269832b80fba218}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Dayane\bibnamedelima Diniz},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2078cdaa3095662344439234a049cbc7}{%
+           family={Lucena},
+           familyi={L\bibinitperiod},
+           given={Laís\bibnamedelima Balla},
+           giveni={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc237a5a44f85dd899a99c64c27e1dcc}{%
+           family={Damasceno},
+           familyi={D\bibinitperiod},
+           given={Athos\bibnamedelimb Ricardo\bibnamedelimb Moraes\bibnamedelima Bastos},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=563cb0270a2e4a1b55ff688fcf3b7698}{%
+           family={Siqueira},
+           familyi={S\bibinitperiod},
+           given={Hugo},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e4962597138cd002d7992ba9b3b96c}{%
+           family={Souza\bibnamedelima Tadano},
+           familyi={S\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Yara},
+           giveni={Y\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0a7669acfb9559c262dcebe4345b0dee}{%
+           family={Caldas},
+           familyi={C\bibinitperiod},
+           given={Ivete\bibnamedelimb Furtado\bibnamedelima Ribeiro},
+           giveni={I\bibinitperiod\bibinitdelim F\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{616cc596755c504ddb993caa4085819a}
+      \strng{fullhash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{bibnamehash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{authorbibnamehash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{authornamehash}{616cc596755c504ddb993caa4085819a}
+      \strng{authorfullhash}{1d64c94870cd49573f91f8286e73ef74}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Research, Society and Development}
+      \field{note}{Publicado: 19/02/2021}
+      \field{number}{2}
+      \field{title}{Clusterização do perfil de adolescentes escolares com predisposição ao uso de substância psicoativas}
+      \field{volume}{10}
+      \field{year}{2021}
+      \field{pages}{e37510212528}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.33448/rsd-v10i2.12528
+      \endverb
+    \endentry
+    \entry{master2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c6a12d26fc68781b5a31d8aa065c9a52}{%
+           family={Master},
+           familyi={M\bibinitperiod},
+           given={Allison},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6b9311fe7e080600add6006d666efc}{%
+           family={Meltzoff},
+           familyi={M\bibinitperiod},
+           given={Andrew\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f74dee8600fd3a4a219714b3827d5f6}{%
+           family={Cheryan},
+           familyi={C\bibinitperiod},
+           given={Sapna},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{60d788f0857a901a7499081dc0c59f1d}
+      \strng{fullhash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{bibnamehash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{authorbibnamehash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{authornamehash}{60d788f0857a901a7499081dc0c59f1d}
+      \strng{authorfullhash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{number}{48}
+      \field{title}{Gender stereotypes about interests start early and cause gender disparities in computer science and engineering}
+      \field{volume}{118}
+      \field{year}{2021}
+      \field{pages}{e2100030118}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.2100030118
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1073/pnas.2100030118
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1073/pnas.2100030118
+      \endverb
+    \endentry
+    \entry{mcguire2021}{article}{}
+      \name{author}{13}{}{%
+        {{un=0,uniquepart=base,hash=e52c6719bcf51b620ad3ea5a5634e54e}{%
+           family={McGuire},
+           familyi={M\bibinitperiod},
+           given={Luke},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4bb9740e6bbf864502d3baef2a66f504}{%
+           family={Monzavi},
+           familyi={M\bibinitperiod},
+           given={Tina},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dea50a12cb4859ca5550dfa17017e1b4}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Adam\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0749e8e8ee33d3cba3fe5bd4b5de6c7b}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Fidelia},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82f8547c04769382a992c6596b3a0d17}{%
+           family={Irvin},
+           familyi={I\bibinitperiod},
+           given={Matthew\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6712901b80f8c619696955c7e1bea71}{%
+           family={Winterbottom},
+           familyi={W\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ffd5a2754420462bd298c22e20fbb78}{%
+           family={Hartstone-Rose},
+           familyi={H\bibinithyphendelim R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1da2b78092edae2755e968b8ca524857}{%
+           family={Rutland},
+           familyi={R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=025e949ec1994262a5fed596d93c8d5c}{%
+           family={Burns},
+           familyi={B\bibinitperiod},
+           given={Karen\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=feba5f223d027cd8fa82e041a3cc3b99}{%
+           family={Butler},
+           familyi={B\bibinitperiod},
+           given={Laurence},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5b9498c53cbe92910321f4819cdb669}{%
+           family={Drews},
+           familyi={D\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=096981368bba1ba92188e5d0f108edc4}{%
+           family={Fields},
+           familyi={F\bibinitperiod},
+           given={Grace\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ad19d952993278cc88a3f2eb5d3271d}{%
+           family={Mulvey},
+           familyi={M\bibinitperiod},
+           given={Kelly\bibnamedelima Lynn},
+           giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{fullhash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{bibnamehash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{authorbibnamehash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{authornamehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{authorfullhash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{title}{Science and Math Interest and Gender Stereotypes: The Role of Educator Gender in Informal Science Learning Sites}
+      \field{volume}{12}
+      \field{year}{2021}
+      \field{pages}{503237}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2021.503237
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3389/fpsyg.2021.503237
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3389/fpsyg.2021.503237
+      \endverb
+    \endentry
+    \entry{mcguire2022}{article}{}
+      \name{author}{14}{}{%
+        {{un=0,uniquepart=base,hash=e52c6719bcf51b620ad3ea5a5634e54e}{%
+           family={McGuire},
+           familyi={M\bibinitperiod},
+           given={Luke},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dea50a12cb4859ca5550dfa17017e1b4}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Adam\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ad19d952993278cc88a3f2eb5d3271d}{%
+           family={Mulvey},
+           familyi={M\bibinitperiod},
+           given={Kelly\bibnamedelima Lynn},
+           giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ffd5a2754420462bd298c22e20fbb78}{%
+           family={Hartstone-Rose},
+           familyi={H\bibinithyphendelim R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6712901b80f8c619696955c7e1bea71}{%
+           family={Winterbottom},
+           familyi={W\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08b778aa7ec08325fb14e44b785662a8}{%
+           family={Joy},
+           familyi={J\bibinitperiod},
+           given={Angelina},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0749e8e8ee33d3cba3fe5bd4b5de6c7b}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Fidelia},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ae1b0235560243d308612ff055cd4fb}{%
+           family={Balkwill},
+           familyi={B\bibinitperiod},
+           given={Frances},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=025e949ec1994262a5fed596d93c8d5c}{%
+           family={Burns},
+           familyi={B\bibinitperiod},
+           given={Karen\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=feba5f223d027cd8fa82e041a3cc3b99}{%
+           family={Butler},
+           familyi={B\bibinitperiod},
+           given={Laurence},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5b9498c53cbe92910321f4819cdb669}{%
+           family={Drews},
+           familyi={D\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f21cdd1a69fee8b0d1f731fb1b8d506}{%
+           family={Fields},
+           familyi={F\bibinitperiod},
+           given={Grace},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=820af43e462e5101816c480f3d9acdd5}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Hannah},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1da2b78092edae2755e968b8ca524857}{%
+           family={Rutland},
+           familyi={R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{fullhash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{bibnamehash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{authorbibnamehash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{authornamehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{authorfullhash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sex Roles}
+      \field{title}{Gender stereotypes and peer selection in STEM domains among children and adolescents}
+      \field{volume}{87}
+      \field{year}{2022}
+      \field{pages}{455\bibrangedash 470}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1007/s11199-022-01327-9
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11199-022-01327-9
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11199-022-01327-9
+      \endverb
+    \endentry
+    \entry{morales2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=790b4f1a96828bac9480b4777079133d}{%
+           family={Morales},
+           familyi={M\bibinitperiod},
+           given={Devon\bibnamedelima X.},
+           giveni={D\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=053487663cfe64853dc0b8b593108e5a}{%
+           family={Grineski},
+           familyi={G\bibinitperiod},
+           given={Sara\bibnamedelima E.},
+           giveni={S\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=52fa96de45072a219f558fee79edba36}{%
+           family={Collins},
+           familyi={C\bibinitperiod},
+           given={Timothy\bibnamedelima W.},
+           giveni={T\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05b65856f5c533084ba62117590badef}
+      \strng{fullhash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{bibnamehash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{authorbibnamehash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{authornamehash}{05b65856f5c533084ba62117590badef}
+      \strng{authorfullhash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of the New York Academy of Sciences}
+      \field{number}{1}
+      \field{title}{Effects of mentor‐mentee discordance on Latinx undergraduates' intent to pursue graduate school and research productivity}
+      \field{volume}{1499}
+      \field{year}{2021}
+      \field{pages}{54\bibrangedash 69}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1111/nyas.14602
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1111/nyas.14602
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1111/nyas.14602
+      \endverb
+    \endentry
+    \entry{opps2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=26719898ef8c6e07fb4388ff96a72199}{%
+           family={Opps},
+           familyi={O\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=196420786af87e02bdb02ce552549742}{%
+           family={Yadav},
+           familyi={Y\bibinitperiod},
+           given={Aman},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Providence, RI, USA}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{fullhash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{bibnamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authorbibnamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authornamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authorfullhash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 53rd ACM Technical Symposium on Computer Science Education (SIGCSE '22)}
+      \field{title}{Who Belongs in Computer Science?}
+      \field{year}{2022}
+      \field{pages}{383}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1145/3478431.3499301
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1145/3478431.3499301
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1145/3478431.3499301
+      \endverb
+    \endentry
+    \entry{park2024}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d68b74d06c03528ac096882fded0820e}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Jeongeun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5e2e87762042ece36e734888d2487f95}{%
+           family={Rose},
+           familyi={R\bibinitperiod},
+           given={Jo},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0791fa485cc60ef01f9191f2919fc85d}{%
+           family={McKeown},
+           familyi={M\bibinitperiod},
+           given={Shelley},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eeaa0cebfda13bee6ad73495e5b3cd98}{%
+           family={Washbrook},
+           familyi={W\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{92ee86c70c1b99d1a763ca89a3fecf17}
+      \strng{fullhash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{bibnamehash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{authorbibnamehash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{authornamehash}{92ee86c70c1b99d1a763ca89a3fecf17}
+      \strng{authorfullhash}{c697e611341f9db633c0f8c1a72cee30}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Issues}
+      \field{note}{Accepted 20 November 2024}
+      \field{number}{4}
+      \field{title}{Occupational aspirations and academic achievement: Rethinking the direction of effects and the role of socioeconomic status in middle childhood and adolescence}
+      \field{volume}{80}
+      \field{year}{2024}
+      \field{pages}{1408\bibrangedash 1432}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/josi.12655
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+    \endentry
+    \entry{pugliese}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3880870f6c26190069480cbf9b284366}{%
+           family={Pugliese},
+           familyi={P\bibinitperiod},
+           given={Gustavo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3880870f6c26190069480cbf9b284366}
+      \strng{fullhash}{3880870f6c26190069480cbf9b284366}
+      \strng{bibnamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authorbibnamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authornamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authorfullhash}{3880870f6c26190069480cbf9b284366}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Curriculo sem Fronteiras}
+      \field{month}{03}
+      \field{title}{STEM Education – um panorama e sua relação com a educação brasileira}
+      \field{volume}{20}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.35786/1645-1384.v20.n1.12
+      \endverb
+    \endentry
+    \entry{randriamihamison2021_hac}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2246fa481e4a1bba0d44d780690dde7a}{%
+           family={Randriamihamison},
+           familyi={R\bibinitperiod},
+           given={Nathanaël},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=944946d57c71dcb15cc028d9bb8edd09}{%
+           family={Vialaneix},
+           familyi={V\bibinitperiod},
+           given={Nathalie},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42ce5737dd50fa4c19939ec66bd2dd58}{%
+           family={Neuvial},
+           familyi={N\bibinitperiod},
+           given={Pierre},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdbf1ddecb6d74bb32612df42e400380}
+      \strng{fullhash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{bibnamehash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{authorbibnamehash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{authornamehash}{bdbf1ddecb6d74bb32612df42e400380}
+      \strng{authorfullhash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1007/s00357-020-09377-y}}
+      \field{journaltitle}{Journal of Classification}
+      \field{note}{Open access under CC BY 4.0}
+      \field{title}{Applicability and interpretability of Ward’s hierarchical agglomerative clustering with or without contiguity constraints}
+      \field{volume}{38}
+      \field{year}{2021}
+      \field{pages}{363\bibrangedash 389}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1007/s00357-020-09377-y
+      \endverb
+    \endentry
+    \entry{schel2025}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8d2af8ffa7d99e310c811b6f15d381bf}{%
+           family={Schel},
+           familyi={S\bibinitperiod},
+           given={Janina},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c845df7e9ff1fda59a3fd133f581a304}{%
+           family={Drechsel},
+           familyi={D\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{fullhash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{bibnamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authorbibnamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authornamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authorfullhash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{note}{ACCEPTED 07 April 2025}
+      \field{number}{1527438}
+      \field{title}{A latent profile analysis for teacher education students’ learning: an overview of competencies in self-regulated learning}
+      \field{volume}{16}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2025.1527438
+      \endverb
+    \endentry
+    \entry{shi2021_elbow}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8ce0d7213dfde041dfdbabd28e8b8342}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Jie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af28882ef032f24d06382ec9cbf3e55b}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Yongjun},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b2a629e6b60af70720637666dfbbf82}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zhaoxiang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7efe4a163819f9ee69ba325e52d8a92}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhihua},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bb36365fec81340f39e68ab97438b7b0}
+      \strng{fullhash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{bibnamehash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{authorbibnamehash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{authornamehash}{bb36365fec81340f39e68ab97438b7b0}
+      \strng{authorfullhash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1186/s13638-021-01910-w}}
+      \field{journaltitle}{EURASIP Journal on Wireless Communications and Networking}
+      \field{note}{Open access}
+      \field{number}{174}
+      \field{title}{A quantitative discriminant method of elbow point for the optimal number of clusters in clustering algorithm}
+      \field{volume}{2021}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 20}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1186/s13638-021-01910-w
+      \endverb
+    \endentry
+    \entry{silva2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=34752d03e31a1ceedd3a009ffda07bbf}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Uyara\bibnamedelima Ferreira},
+           giveni={U\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5587e690d877d200bb6cb8f693d26e58}{%
+           family={Ferreira},
+           familyi={F\bibinitperiod},
+           given={Deller\bibnamedelima James},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60321e2c89213aa8b7743704b8474f02}{%
+           family={Ambrósio},
+           familyi={A\bibinitperiod},
+           given={Ana\bibnamedelimb Paula\bibnamedelima Laboissière},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c14dcc6fbdac89299aa4fb0f5b5d6da}{%
+           family={Santos\bibnamedelima Oliveira},
+           familyi={S\bibinitperiod\bibinitdelim O\bibinitperiod},
+           given={João\bibnamedelima Lucas},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0,
+           prefix={dos},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{4567a38ce39d2ee003a3fd4262d4b2ab}
+      \strng{fullhash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{bibnamehash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{authorbibnamehash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{authornamehash}{4567a38ce39d2ee003a3fd4262d4b2ab}
+      \strng{authorfullhash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educação em Revista (Educ. Pesqui.)}
+      \field{title}{Problemas enfrentados por alunas de graduação em ciência da computação: uma revisão sistemática}
+      \field{volume}{48}
+      \field{year}{2022}
+      \field{pages}{e236643}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1590/S1678-4634202248236643
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1590/S1678-4634202248236643
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1590/S1678-4634202248236643
+      \endverb
+    \endentry
+    \entry{nanal2024_shap}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a766f0e2c24e1cc8e05b56d8e9d180c4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Nan},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76653e39450f8c0603c914937fccb188}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hongyan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9306f07e5839fd21369d3864f191d815}{%
+           family={Dahal},
+           familyi={D\bibinitperiod},
+           given={Ashok},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b7eeae018bcba28226bef56a561842f}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Weiming},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b24161b430375d9f0dc7d88a0db2093c}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7ef2c4dd451f68344469c663ba08382}{%
+           family={Lombardo},
+           familyi={L\bibinitperiod},
+           given={Luigi},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{38ff65b1c9d6ab92cd9acfc24a5a6264}
+      \strng{fullhash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{bibnamehash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{authorbibnamehash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{authornamehash}{38ff65b1c9d6ab92cd9acfc24a5a6264}
+      \strng{authorfullhash}{36fe269c38ec400b3a9613edddc4083d}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1016/j.gsf.2024.101800}}
+      \field{journaltitle}{Geoscience Frontiers}
+      \field{note}{Open access under CC BY-NC-ND 4.0}
+      \field{number}{1}
+      \field{title}{On the use of explainable AI for susceptibility modeling: Examining the spatial pattern of SHAP values}
+      \field{volume}{15}
+      \field{year}{2024}
+      \field{pages}{101800}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.gsf.2024.101800
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{arshad2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=081e1cc6eff7ece95dc5d1788f480213}{%
+           family={Arshad},
+           familyi={A\bibinitperiod},
+           given={Aleena},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59c420b171011ed10e91806d47e7936}{%
+           family={Arshad},
+           familyi={A\bibinitperiod},
+           given={Arooj},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{fullhash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{bibnamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authorbibnamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authornamehash}{bfe9986e7290bd4541955271ec2bed89}
+      \strng{authorfullhash}{bfe9986e7290bd4541955271ec2bed89}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Professional \& Applied Psychology}
+      \field{note}{Accepted 28 September 2024}
+      \field{number}{4}
+      \field{title}{Navigating Educational Pathways: How Collectivistic Cultural Norms Shape Educational Choices in College Students}
+      \field{volume}{5}
+      \field{year}{2024}
+      \field{pages}{697\bibrangedash 710}
+      \range{pages}{14}
+      \verb{doi}
+      \verb https://doi.org/10.52053/jpap.v5i4.317
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+    \endentry
+    \entry{bohrnstedt2024}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=10237a129e0c6478de3db3ba84c77bf1}{%
+           family={Bohrnstedt},
+           familyi={B\bibinitperiod},
+           given={George\bibnamedelima W.},
+           giveni={G\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7bdb2a27119a30bf0e5e47eab570f924}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Jizhi},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6eeb66ec000afb82380226699a5a67c6}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Mengyi},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f97532824aedffe6c120da81380bcb6}{%
+           family={Ikoma},
+           familyi={I\bibinitperiod},
+           given={Sakiko},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0fb162f8a15ee72d8bf7d3533673236d}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Bitnara\bibnamedelima Jasmine},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bb491d82a3527dd8ae36654cac7aa8a0}{%
+           family={Broer},
+           familyi={B\bibinitperiod},
+           given={Markus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e3edf9d9c705d7a0ee68d4344ab0590b}
+      \strng{fullhash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{bibnamehash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{authorbibnamehash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \strng{authornamehash}{e3edf9d9c705d7a0ee68d4344ab0590b}
+      \strng{authorfullhash}{882b2ab4deee13c8d65c0c382a120aa5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AERA Open}
+      \field{number}{1}
+      \field{title}{Mathematics Motivation and Mathematics Performance: Does Gender Play a Role?}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 17}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1177/23328584241298272
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1177/23328584241298272
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1177/23328584241298272
+      \endverb
+    \endentry
+    \entry{inep2023}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=aa43becf0d21463be7540bf3b40bf243}{%
+           family={Brasil},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep)}%
+      }
+      \list{location}{1}{%
+        {Brasília, DF}%
+      }
+      \strng{namehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{fullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{bibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorbibnamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authornamehash}{aa43becf0d21463be7540bf3b40bf243}
+      \strng{authorfullhash}{aa43becf0d21463be7540bf3b40bf243}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Censo da Educação Superior 2023: notas estatísticas}
+      \field{type}{Relatório técnico}
+      \field{year}{2024}
+    \endentry
+    \entry{breiman2001_random_forests}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Kluwer Academic Publishers}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://link.springer.com/article/10.1023/A:1010933404324}}
+      \field{journaltitle}{Machine Learning}
+      \field{note}{Official publication; PDF attached in this work}
+      \field{number}{1}
+      \field{title}{Random Forests}
+      \field{volume}{45}
+      \field{year}{2001}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+    \endentry
+    \entry{oliveira2023}{article}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=76be333646fe530956fb71eaf9a8325f}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Ana\bibnamedelimb Luíza\bibnamedelima Matos},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=1,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{fullhash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{bibnamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authorbibnamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authornamehash}{76be333646fe530956fb71eaf9a8325f}
+      \strng{authorfullhash}{76be333646fe530956fb71eaf9a8325f}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Avaliação (Campinas)}
+      \field{note}{Aprovado em: 13 de novembro de 2020}
+      \field{number}{1}
+      \field{title}{Perfil dos estudantes de graduação entre 2001 e 2015: uma revisão}
+      \field{volume}{26}
+      \field{year}{2021}
+      \field{pages}{237\bibrangedash 252}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1590/S1414-40772021000100013
+      \endverb
+    \endentry
+    \entry{oliveira2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=e88c8c929564a3467f46ca8016d9f05b}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Pamella\bibnamedelimb Letícia\bibnamedelima Silva},
+           giveni={P\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=1,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=2d1d333fdfee999bee3f5281403e94b5}{%
+           family={Rodrigues},
+           familyi={R\bibinitperiod},
+           given={Rodrigo\bibnamedelima Lins},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c54f09cdfd1aec08da50830b40e34fab}{%
+           family={Ramos},
+           familyi={R\bibinitperiod},
+           given={Jorge\bibnamedelimb Luis\bibnamedelima Cavalcanti},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5cca9de5b3706df8fd39d5eb69b63b4}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={João\bibnamedelimb Carlos\bibnamedelima Sedraz},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3934f35592bafc19ef0ceaf9ed62fdbe}
+      \strng{fullhash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{bibnamehash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{authorbibnamehash}{172511189b3f74d674acdab7f0c9d842}
+      \strng{authornamehash}{3934f35592bafc19ef0ceaf9ed62fdbe}
+      \strng{authorfullhash}{172511189b3f74d674acdab7f0c9d842}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Brasileira de Informática na Educação}
+      \field{note}{Published: 13/Feb/2022}
+      \field{title}{Identificação de Pesquisas e Análise de Algoritmos de Clusterização para a Descoberta de Perfis de Engajamento}
+      \field{volume}{30}
+      \field{year}{2022}
+      \field{pages}{01\bibrangedash 19}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.5753/rbie.2022.2508
+      \endverb
+    \endentry
+    \entry{menezes2021}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=82e72edf1a2fdbdbb7d940259ab54d15}{%
+           family={Oliveira\bibnamedelima Menezes},
+           familyi={O\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Suzy\bibnamedelima Kamylla},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=d91868c0bd315c6999895362fffb9c29}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Mario\bibnamedelimb Diego\bibnamedelima Ferreira},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0,
+           prefix={dos},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{88b36073436d0498d849d960d6d99277}
+      \strng{fullhash}{88b36073436d0498d849d960d6d99277}
+      \strng{bibnamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authorbibnamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authornamehash}{88b36073436d0498d849d960d6d99277}
+      \strng{authorfullhash}{88b36073436d0498d849d960d6d99277}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Brasileira de Informática na Educação}
+      \field{title}{Gender in Computer Education in Brazil and the Entry of Girls into the Area - A Systematic Review of Literature}
+      \field{volume}{29}
+      \field{year}{2021}
+      \field{pages}{456\bibrangedash 484}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.5753/RBIE.2021.29.0.456
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5753/RBIE.2021.29.0.456
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5753/RBIE.2021.29.0.456
+      \endverb
+    \endentry
+    \entry{dulce2022}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=164611c267f42ea6722796a30d7f61a1}{%
+           family={Dulce-Salcedo},
+           familyi={D\bibinithyphendelim S\bibinitperiod},
+           given={Olga\bibnamedelima Victoria},
+           giveni={O\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99bcd71fd02d296ffaedb503c8d3fb89}{%
+           family={Maldonado},
+           familyi={M\bibinitperiod},
+           given={Darío},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38037a08c70464bcef629d4536eb28de}{%
+           family={Sánchez},
+           familyi={S\bibinitperiod},
+           given={Fabio},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{efed8dfe553201ab6e6aacc5dccc163c}
+      \strng{fullhash}{a5e98223451614631379431f0af0abd7}
+      \strng{bibnamehash}{a5e98223451614631379431f0af0abd7}
+      \strng{authorbibnamehash}{a5e98223451614631379431f0af0abd7}
+      \strng{authornamehash}{efed8dfe553201ab6e6aacc5dccc163c}
+      \strng{authorfullhash}{a5e98223451614631379431f0af0abd7}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Educational Development}
+      \field{title}{Is the proportion of female STEM teachers in secondary education related to women’s enrollment in tertiary education STEM programs?}
+      \field{volume}{91}
+      \field{year}{2022}
+      \field{pages}{102591}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ijedudev.2022.102591
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.ijedudev.2022.102591
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.ijedudev.2022.102591
+      \endverb
+    \endentry
+    \entry{elvirazorzo2025}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9083e2442736134f585bea2159c09913}{%
+           family={Elvira-Zorzo},
+           familyi={E\bibinithyphendelim Z\bibinitperiod},
+           given={María\bibnamedelima Natividad},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4a33dcc4cbc9f9326c6d7aca76964a51}{%
+           family={Gandarillas},
+           familyi={G\bibinitperiod},
+           given={Miguel\bibnamedelima Ángel},
+           giveni={M\bibinitperiod\bibinitdelim Á\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e42f50229a5750bf6be795480484de10}{%
+           family={Martí-González},
+           familyi={M\bibinithyphendelim G\bibinitperiod},
+           given={Mariacarla},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{04e654420ff55ba14d96af3d591a1c4a}
+      \strng{fullhash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{bibnamehash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{authorbibnamehash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \strng{authornamehash}{04e654420ff55ba14d96af3d591a1c4a}
+      \strng{authorfullhash}{3a04366134ce8ed0e8cda459a62b0bc6}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Social Sciences}
+      \field{number}{2}
+      \field{title}{Psychosocial Differences Between Female and Male Students in Learning Patterns and Mental Health-Related Indicators in STEM vs. Non-STEM Fields}
+      \field{volume}{14}
+      \field{year}{2025}
+      \field{pages}{71}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/socsci14020071
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3390/socsci14020071
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3390/socsci14020071
+      \endverb
+    \endentry
+    \entry{emran2020}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=306102ca07d62f75cad9020198d12934}{%
+           family={Emran},
+           familyi={E\bibinitperiod},
+           given={Ameer},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ee1c21176d960198c9016f5e16a1ba8}{%
+           family={Spektor-Levy},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={Ornit},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f1212ea7283534837effc38af4c4843}{%
+           family={Tal},
+           familyi={T\bibinitperiod},
+           given={Ofra\bibnamedelima Paz},
+           giveni={O\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ff84501250f1e31089e5553922af28e5}{%
+           family={Assaraf},
+           familyi={A\bibinitperiod},
+           given={Orit\bibnamedelimb Ben\bibnamedelima Zvi},
+           giveni={O\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{727fe0fcfa3acd37e860c77609aafcb3}
+      \strng{fullhash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{bibnamehash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{authorbibnamehash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \strng{authornamehash}{727fe0fcfa3acd37e860c77609aafcb3}
+      \strng{authorfullhash}{364d222a53b4d6ea4f1ccddea7d6ee53}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science \& Education}
+      \field{title}{Understanding Students’ Perceptions of the Nature of Science in the Context of Their Gender and Their Parents’ Occupation}
+      \field{volume}{29}
+      \field{year}{2020}
+      \field{pages}{237\bibrangedash 261}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1007/s11191-020-00103-z
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11191-020-00103-z
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11191-020-00103-z
+      \endverb
+    \endentry
+    \entry{edps_xai}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b92ff15057fb0eaa3233c2c5ad151e13}{%
+           family={{European Data Protection Supervisor}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{fullhash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{bibnamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authorbibnamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authornamehash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \strng{authorfullhash}{b92ff15057fb0eaa3233c2c5ad151e13}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://edps.europa.eu}}
+      \field{note}{Placeholder entry — replace with the authoritative reference/URL}
+      \field{title}{EDPS TechDispatch on Explainable Artificial Intelligence}
+      \field{year}{2021}
+    \endentry
+    \entry{feige2025}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=80f119060eb28cc78f90cd5423464d64}{%
+           family={Feige},
+           familyi={F\bibinitperiod},
+           given={Paulina},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0436fa280424cd3c6c6d468113ae3e3c}{%
+           family={Watermann},
+           familyi={W\bibinitperiod},
+           given={Rainer},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=89a5d1e5d36fc243d132a31001403e5d}{%
+           family={Simpkins},
+           familyi={S\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=227361cde254f599b973acc5752060ad}{%
+           family={Eccles},
+           familyi={E\bibinitperiod},
+           given={Jacquelynne\bibnamedelima Sue},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59f0e50b059592982d5b865db3d4cad6}{%
+           family={Oppermann},
+           familyi={O\bibinitperiod},
+           given={Elisa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6bfa94a78566ebf9ef0e8c289286f477}
+      \strng{fullhash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{bibnamehash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{authorbibnamehash}{c0c61faa34285649375ac232b4b981aa}
+      \strng{authornamehash}{6bfa94a78566ebf9ef0e8c289286f477}
+      \strng{authorfullhash}{c0c61faa34285649375ac232b4b981aa}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PLOS ONE}
+      \field{number}{2}
+      \field{title}{Impact of mothers’ and fathers’ math self-concept of ability, child-specific beliefs and behaviors on girls’ and boys’ math self-concept of ability}
+      \field{volume}{20}
+      \field{year}{2025}
+      \field{pages}{e0317837}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1371/journal.pone.0317837
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1371/journal.pone.0317837
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1371/journal.pone.0317837
+      \endverb
+    \endentry
+    \entry{gencel2025}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=a0ef9e922e76d8bfe57d78b4c891962f}{%
+           family={Gencel-Augusto},
+           familyi={G\bibinithyphendelim A\bibinitperiod},
+           given={Jovanka},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d49de55074e9c266d62e1d6df6a392c9}{%
+           family={Minaya},
+           familyi={M\bibinitperiod},
+           given={Natasha\bibnamedelima J.},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b24c9055abb7c55e6f45d59b3ee8b0f7}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Daniel\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bed072cddc55194860a5f645a8328b61}{%
+           family={Grandis},
+           familyi={G\bibinitperiod},
+           given={Jennifer\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{30b6763edd41b9b0348581028878db58}
+      \strng{fullhash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{bibnamehash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{authorbibnamehash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \strng{authornamehash}{30b6763edd41b9b0348581028878db58}
+      \strng{authorfullhash}{d65d9488eb9a4e88c5005bff87e3b7ee}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{CA: A Cancer Journal for Clinicians}
+      \field{note}{Accepted 15 October 2024}
+      \field{number}{1}
+      \field{title}{Underrepresentation of Hispanic women in science, technology, engineering, mathematics, and medicine}
+      \field{volume}{75}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 20}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.3322/caac.21875
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3322/caac.21875
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3322/caac.21875
+      \endverb
+    \endentry
+    \entry{han2011datamining}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7cacfe272c4d395c979d6aecd2f5ec9c}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Jiawei},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=795a5b818011e939f0720e02f58fc3b7}{%
+           family={Kamber},
+           familyi={K\bibinitperiod},
+           given={Micheline},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=56af930e1f5e2c9a791b71e7b347c0ba}{%
+           family={Pei},
+           familyi={P\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Morgan Kaufmann}%
+      }
+      \strng{namehash}{98470ec376276ab821f0f5c1661aaa94}
+      \strng{fullhash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{bibnamehash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{authorbibnamehash}{0220571bc54b6a49e24235f35ac40f4d}
+      \strng{authornamehash}{98470ec376276ab821f0f5c1661aaa94}
+      \strng{authorfullhash}{0220571bc54b6a49e24235f35ac40f4d}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{title}{Data Mining: Concepts and Techniques}
+      \field{year}{2011}
+    \endentry
+    \entry{hsieh2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2c45b10c48b54ec327b6f667b5ac906d}{%
+           family={Hsieh},
+           familyi={H\bibinitperiod},
+           given={Tzu-Ying},
+           giveni={T\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=33fb72e1728d8d323c4ccf1c43bbe53c}{%
+           family={Simpkins},
+           familyi={S\bibinitperiod},
+           given={Sandra\bibnamedelima D.},
+           giveni={S\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db109d312d20075bdc66a16319b71314}
+      \strng{fullhash}{db109d312d20075bdc66a16319b71314}
+      \strng{bibnamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authorbibnamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authornamehash}{db109d312d20075bdc66a16319b71314}
+      \strng{authorfullhash}{db109d312d20075bdc66a16319b71314}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Adolescence}
+      \field{number}{5}
+      \field{title}{Longitudinal associations between parent degree/occupation, parent support, and adolescent motivational beliefs in STEM}
+      \field{volume}{94}
+      \field{year}{2022}
+      \field{pages}{728\bibrangedash 747}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1002/jad.12059
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1002/jad.12059
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1002/jad.12059
+      \endverb
+    \endentry
+    \entry{guimaraes2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=f297038966618e6a02cd642798b9a34d}{%
+           family={Junior},
+           familyi={J\bibinitperiod},
+           given={José\bibnamedelimb Carlos\bibnamedelima Guimarães},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b4446deec0fc5e7006d9b3b0ca5d126}{%
+           family={Nascimento},
+           familyi={N\bibinitperiod},
+           given={Isidro\bibnamedelimb José\bibnamedelimb Bezerra\bibnamedelimb Maciel\bibnamedelima Fortaleza},
+           giveni={I\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0,
+           prefix={do},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=e5487326df2bb0a9f39323664d067c0d}{%
+           family={Polak},
+           familyi={P\bibinitperiod},
+           given={Avanilde},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=813b0ceeb8919e4560ebeaf9623ccfc2}{%
+           family={Chagas},
+           familyi={C\bibinitperiod},
+           given={Leandro\bibnamedelima Pereira},
+           giveni={L\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c21f806eea91387128d4c79adc6403ea}
+      \strng{fullhash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{bibnamehash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{authorbibnamehash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \strng{authornamehash}{c21f806eea91387128d4c79adc6403ea}
+      \strng{authorfullhash}{693f2c8fc02d28875dca4cd34e7f1970}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Contemporânea}
+      \field{note}{Accepted 08/08/2023}
+      \field{number}{8}
+      \field{title}{ANÁLISE DE DADOS EDUCACIONAIS: COMO A TECNOLOGIA PODE SER USADA PARA OBTER INSIGHTS SOBRE O DESEMPENHO DOS ALUNOS}
+      \field{volume}{3}
+      \field{year}{2023}
+      \field{pages}{11056\bibrangedash 11072}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.56083/RCV3N8-061
+      \endverb
+    \endentry
+    \entry{lundberg2020_treeexplainer}{article}{}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=2a1075150e1e1dad8127b019f7ca9031}{%
+           family={Lundberg},
+           familyi={L\bibinitperiod},
+           given={Scott\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9da6a69061a4f38a67b6d8e4df7830d}{%
+           family={Erion},
+           familyi={E\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e968c15e23ad11d49032806ba28ac4ad}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Hugh},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7cfb157fbe03f5c41bee2e189420421b}{%
+           family={DeGrave},
+           familyi={D\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=483c343e0e18809254224720554864bc}{%
+           family={Prutkin},
+           familyi={P\bibinitperiod},
+           given={Jordan\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0e0a40efd36e7c981cbdcf5a76318b2d}{%
+           family={Nair},
+           familyi={N\bibinitperiod},
+           given={Bala},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7b3ee30963aac93564381f6ef899797}{%
+           family={Katz},
+           familyi={K\bibinitperiod},
+           given={Ronit},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32f7c8078f500c4f5fc83309f1238c4f}{%
+           family={Himmelfarb},
+           familyi={H\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=51647a8209fa0dc179d77e66788d6b9b}{%
+           family={Bansal},
+           familyi={B\bibinitperiod},
+           given={Nisha},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee964079d93879aaef2382a5fff343d3}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Su-In},
+           giveni={S\bibinithyphendelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{fullhash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{bibnamehash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{authorbibnamehash}{a32adcaa746e209abf23c3d5d783b140}
+      \strng{authornamehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{authorfullhash}{a32adcaa746e209abf23c3d5d783b140}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1038/s42256-019-0138-9}}
+      \field{journaltitle}{Nature Machine Intelligence}
+      \field{note}{Open access}
+      \field{number}{1}
+      \field{title}{From local explanations to global understanding with explainable AI for trees}
+      \field{volume}{2}
+      \field{year}{2020}
+      \field{pages}{56\bibrangedash 67}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s42256-019-0138-9
+      \endverb
+    \endentry
+    \entry{martins2021}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=309900575d68c89bb269832b80fba218}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Dayane\bibnamedelima Diniz},
+           giveni={D\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2078cdaa3095662344439234a049cbc7}{%
+           family={Lucena},
+           familyi={L\bibinitperiod},
+           given={Laís\bibnamedelima Balla},
+           giveni={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc237a5a44f85dd899a99c64c27e1dcc}{%
+           family={Damasceno},
+           familyi={D\bibinitperiod},
+           given={Athos\bibnamedelimb Ricardo\bibnamedelimb Moraes\bibnamedelima Bastos},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=563cb0270a2e4a1b55ff688fcf3b7698}{%
+           family={Siqueira},
+           familyi={S\bibinitperiod},
+           given={Hugo},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e4962597138cd002d7992ba9b3b96c}{%
+           family={Souza\bibnamedelima Tadano},
+           familyi={S\bibinitperiod\bibinitdelim T\bibinitperiod},
+           given={Yara},
+           giveni={Y\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0a7669acfb9559c262dcebe4345b0dee}{%
+           family={Caldas},
+           familyi={C\bibinitperiod},
+           given={Ivete\bibnamedelimb Furtado\bibnamedelima Ribeiro},
+           giveni={I\bibinitperiod\bibinitdelim F\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{616cc596755c504ddb993caa4085819a}
+      \strng{fullhash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{bibnamehash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{authorbibnamehash}{1d64c94870cd49573f91f8286e73ef74}
+      \strng{authornamehash}{616cc596755c504ddb993caa4085819a}
+      \strng{authorfullhash}{1d64c94870cd49573f91f8286e73ef74}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Research, Society and Development}
+      \field{note}{Publicado: 19/02/2021}
+      \field{number}{2}
+      \field{title}{Clusterização do perfil de adolescentes escolares com predisposição ao uso de substância psicoativas}
+      \field{volume}{10}
+      \field{year}{2021}
+      \field{pages}{e37510212528}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.33448/rsd-v10i2.12528
+      \endverb
+    \endentry
+    \entry{master2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c6a12d26fc68781b5a31d8aa065c9a52}{%
+           family={Master},
+           familyi={M\bibinitperiod},
+           given={Allison},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6b9311fe7e080600add6006d666efc}{%
+           family={Meltzoff},
+           familyi={M\bibinitperiod},
+           given={Andrew\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f74dee8600fd3a4a219714b3827d5f6}{%
+           family={Cheryan},
+           familyi={C\bibinitperiod},
+           given={Sapna},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{60d788f0857a901a7499081dc0c59f1d}
+      \strng{fullhash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{bibnamehash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{authorbibnamehash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \strng{authornamehash}{60d788f0857a901a7499081dc0c59f1d}
+      \strng{authorfullhash}{b84fdc87ae9ab32efee2844338fa3b7f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{number}{48}
+      \field{title}{Gender stereotypes about interests start early and cause gender disparities in computer science and engineering}
+      \field{volume}{118}
+      \field{year}{2021}
+      \field{pages}{e2100030118}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1073/pnas.2100030118
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1073/pnas.2100030118
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1073/pnas.2100030118
+      \endverb
+    \endentry
+    \entry{mcguire2022}{article}{}
+      \name{author}{14}{}{%
+        {{un=0,uniquepart=base,hash=e52c6719bcf51b620ad3ea5a5634e54e}{%
+           family={McGuire},
+           familyi={M\bibinitperiod},
+           given={Luke},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dea50a12cb4859ca5550dfa17017e1b4}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Adam\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ad19d952993278cc88a3f2eb5d3271d}{%
+           family={Mulvey},
+           familyi={M\bibinitperiod},
+           given={Kelly\bibnamedelima Lynn},
+           giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ffd5a2754420462bd298c22e20fbb78}{%
+           family={Hartstone-Rose},
+           familyi={H\bibinithyphendelim R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6712901b80f8c619696955c7e1bea71}{%
+           family={Winterbottom},
+           familyi={W\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08b778aa7ec08325fb14e44b785662a8}{%
+           family={Joy},
+           familyi={J\bibinitperiod},
+           given={Angelina},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0749e8e8ee33d3cba3fe5bd4b5de6c7b}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Fidelia},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ae1b0235560243d308612ff055cd4fb}{%
+           family={Balkwill},
+           familyi={B\bibinitperiod},
+           given={Frances},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=025e949ec1994262a5fed596d93c8d5c}{%
+           family={Burns},
+           familyi={B\bibinitperiod},
+           given={Karen\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=feba5f223d027cd8fa82e041a3cc3b99}{%
+           family={Butler},
+           familyi={B\bibinitperiod},
+           given={Laurence},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5b9498c53cbe92910321f4819cdb669}{%
+           family={Drews},
+           familyi={D\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f21cdd1a69fee8b0d1f731fb1b8d506}{%
+           family={Fields},
+           familyi={F\bibinitperiod},
+           given={Grace},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=820af43e462e5101816c480f3d9acdd5}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Hannah},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1da2b78092edae2755e968b8ca524857}{%
+           family={Rutland},
+           familyi={R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{fullhash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{bibnamehash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{authorbibnamehash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \strng{authornamehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{authorfullhash}{1ccae31cae0e3f4cade79d08a6049d8a}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sex Roles}
+      \field{title}{Gender stereotypes and peer selection in STEM domains among children and adolescents}
+      \field{volume}{87}
+      \field{year}{2022}
+      \field{pages}{455\bibrangedash 470}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1007/s11199-022-01327-9
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11199-022-01327-9
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11199-022-01327-9
+      \endverb
+    \endentry
+    \entry{mcguire2021}{article}{}
+      \name{author}{13}{}{%
+        {{un=0,uniquepart=base,hash=e52c6719bcf51b620ad3ea5a5634e54e}{%
+           family={McGuire},
+           familyi={M\bibinitperiod},
+           given={Luke},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4bb9740e6bbf864502d3baef2a66f504}{%
+           family={Monzavi},
+           familyi={M\bibinitperiod},
+           given={Tina},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dea50a12cb4859ca5550dfa17017e1b4}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Adam\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0749e8e8ee33d3cba3fe5bd4b5de6c7b}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Fidelia},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82f8547c04769382a992c6596b3a0d17}{%
+           family={Irvin},
+           familyi={I\bibinitperiod},
+           given={Matthew\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6712901b80f8c619696955c7e1bea71}{%
+           family={Winterbottom},
+           familyi={W\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ffd5a2754420462bd298c22e20fbb78}{%
+           family={Hartstone-Rose},
+           familyi={H\bibinithyphendelim R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1da2b78092edae2755e968b8ca524857}{%
+           family={Rutland},
+           familyi={R\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=025e949ec1994262a5fed596d93c8d5c}{%
+           family={Burns},
+           familyi={B\bibinitperiod},
+           given={Karen\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=feba5f223d027cd8fa82e041a3cc3b99}{%
+           family={Butler},
+           familyi={B\bibinitperiod},
+           given={Laurence},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5b9498c53cbe92910321f4819cdb669}{%
+           family={Drews},
+           familyi={D\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=096981368bba1ba92188e5d0f108edc4}{%
+           family={Fields},
+           familyi={F\bibinitperiod},
+           given={Grace\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ad19d952993278cc88a3f2eb5d3271d}{%
+           family={Mulvey},
+           familyi={M\bibinitperiod},
+           given={Kelly\bibnamedelima Lynn},
+           giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{fullhash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{bibnamehash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{authorbibnamehash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \strng{authornamehash}{bdc0d34512b1fcf81a3c5ba39b5826b3}
+      \strng{authorfullhash}{e9b2a672bb63884c6e854e6c7fe5f705}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{title}{Science and Math Interest and Gender Stereotypes: The Role of Educator Gender in Informal Science Learning Sites}
+      \field{volume}{12}
+      \field{year}{2021}
+      \field{pages}{503237}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2021.503237
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.3389/fpsyg.2021.503237
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.3389/fpsyg.2021.503237
+      \endverb
+    \endentry
+    \entry{morales2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=790b4f1a96828bac9480b4777079133d}{%
+           family={Morales},
+           familyi={M\bibinitperiod},
+           given={Devon\bibnamedelima X.},
+           giveni={D\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=053487663cfe64853dc0b8b593108e5a}{%
+           family={Grineski},
+           familyi={G\bibinitperiod},
+           given={Sara\bibnamedelima E.},
+           giveni={S\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=52fa96de45072a219f558fee79edba36}{%
+           family={Collins},
+           familyi={C\bibinitperiod},
+           given={Timothy\bibnamedelima W.},
+           giveni={T\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05b65856f5c533084ba62117590badef}
+      \strng{fullhash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{bibnamehash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{authorbibnamehash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \strng{authornamehash}{05b65856f5c533084ba62117590badef}
+      \strng{authorfullhash}{0a884ed7905fc4dc69671c0e60b95fb4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of the New York Academy of Sciences}
+      \field{number}{1}
+      \field{title}{Effects of mentor‐mentee discordance on Latinx undergraduates' intent to pursue graduate school and research productivity}
+      \field{volume}{1499}
+      \field{year}{2021}
+      \field{pages}{54\bibrangedash 69}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1111/nyas.14602
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1111/nyas.14602
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1111/nyas.14602
+      \endverb
+    \endentry
+    \entry{opps2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=26719898ef8c6e07fb4388ff96a72199}{%
+           family={Opps},
+           familyi={O\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=196420786af87e02bdb02ce552549742}{%
+           family={Yadav},
+           familyi={Y\bibinitperiod},
+           given={Aman},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Providence, RI, USA}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{fullhash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{bibnamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authorbibnamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authornamehash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \strng{authorfullhash}{1e8b8af5bc999194e9e3e65b28b16301}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 53rd ACM Technical Symposium on Computer Science Education (SIGCSE '22)}
+      \field{title}{Who Belongs in Computer Science?}
+      \field{year}{2022}
+      \field{pages}{383}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1145/3478431.3499301
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1145/3478431.3499301
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1145/3478431.3499301
+      \endverb
+    \endentry
+    \entry{park2024}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d68b74d06c03528ac096882fded0820e}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Jeongeun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5e2e87762042ece36e734888d2487f95}{%
+           family={Rose},
+           familyi={R\bibinitperiod},
+           given={Jo},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0791fa485cc60ef01f9191f2919fc85d}{%
+           family={McKeown},
+           familyi={M\bibinitperiod},
+           given={Shelley},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eeaa0cebfda13bee6ad73495e5b3cd98}{%
+           family={Washbrook},
+           familyi={W\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{92ee86c70c1b99d1a763ca89a3fecf17}
+      \strng{fullhash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{bibnamehash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{authorbibnamehash}{c697e611341f9db633c0f8c1a72cee30}
+      \strng{authornamehash}{92ee86c70c1b99d1a763ca89a3fecf17}
+      \strng{authorfullhash}{c697e611341f9db633c0f8c1a72cee30}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Issues}
+      \field{note}{Accepted 20 November 2024}
+      \field{number}{4}
+      \field{title}{Occupational aspirations and academic achievement: Rethinking the direction of effects and the role of socioeconomic status in middle childhood and adolescence}
+      \field{volume}{80}
+      \field{year}{2024}
+      \field{pages}{1408\bibrangedash 1432}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/josi.12655
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1111/josi.12655
+      \endverb
+    \endentry
+    \entry{pugliese}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3880870f6c26190069480cbf9b284366}{%
+           family={Pugliese},
+           familyi={P\bibinitperiod},
+           given={Gustavo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3880870f6c26190069480cbf9b284366}
+      \strng{fullhash}{3880870f6c26190069480cbf9b284366}
+      \strng{bibnamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authorbibnamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authornamehash}{3880870f6c26190069480cbf9b284366}
+      \strng{authorfullhash}{3880870f6c26190069480cbf9b284366}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Curriculo sem Fronteiras}
+      \field{month}{03}
+      \field{title}{STEM Education – um panorama e sua relação com a educação brasileira}
+      \field{volume}{20}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.35786/1645-1384.v20.n1.12
+      \endverb
+    \endentry
+    \entry{randriamihamison2021_hac}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2246fa481e4a1bba0d44d780690dde7a}{%
+           family={Randriamihamison},
+           familyi={R\bibinitperiod},
+           given={Nathanaël},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=944946d57c71dcb15cc028d9bb8edd09}{%
+           family={Vialaneix},
+           familyi={V\bibinitperiod},
+           given={Nathalie},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42ce5737dd50fa4c19939ec66bd2dd58}{%
+           family={Neuvial},
+           familyi={N\bibinitperiod},
+           given={Pierre},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdbf1ddecb6d74bb32612df42e400380}
+      \strng{fullhash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{bibnamehash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{authorbibnamehash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \strng{authornamehash}{bdbf1ddecb6d74bb32612df42e400380}
+      \strng{authorfullhash}{e8e8f570d1064cf5767efa67bbc18fc2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1007/s00357-020-09377-y}}
+      \field{journaltitle}{Journal of Classification}
+      \field{note}{Open access under CC BY 4.0}
+      \field{title}{Applicability and interpretability of Ward’s hierarchical agglomerative clustering with or without contiguity constraints}
+      \field{volume}{38}
+      \field{year}{2021}
+      \field{pages}{363\bibrangedash 389}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1007/s00357-020-09377-y
+      \endverb
+    \endentry
+    \entry{schel2025}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8d2af8ffa7d99e310c811b6f15d381bf}{%
+           family={Schel},
+           familyi={S\bibinitperiod},
+           given={Janina},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c845df7e9ff1fda59a3fd133f581a304}{%
+           family={Drechsel},
+           familyi={D\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{fullhash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{bibnamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authorbibnamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authornamehash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \strng{authorfullhash}{d7e300bebaaa9a81e9053717a0f2c984}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{note}{ACCEPTED 07 April 2025}
+      \field{number}{1527438}
+      \field{title}{A latent profile analysis for teacher education students’ learning: an overview of competencies in self-regulated learning}
+      \field{volume}{16}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2025.1527438
+      \endverb
+    \endentry
+    \entry{shi2021_elbow}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8ce0d7213dfde041dfdbabd28e8b8342}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Jie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af28882ef032f24d06382ec9cbf3e55b}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Yongjun},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b2a629e6b60af70720637666dfbbf82}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zhaoxiang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7efe4a163819f9ee69ba325e52d8a92}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhihua},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bb36365fec81340f39e68ab97438b7b0}
+      \strng{fullhash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{bibnamehash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{authorbibnamehash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \strng{authornamehash}{bb36365fec81340f39e68ab97438b7b0}
+      \strng{authorfullhash}{1c04085f5bf2b2476c10bfc920c5beb7}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1186/s13638-021-01910-w}}
+      \field{journaltitle}{EURASIP Journal on Wireless Communications and Networking}
+      \field{note}{Open access}
+      \field{number}{174}
+      \field{title}{A quantitative discriminant method of elbow point for the optimal number of clusters in clustering algorithm}
+      \field{volume}{2021}
+      \field{year}{2021}
+      \field{pages}{1\bibrangedash 20}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1186/s13638-021-01910-w
+      \endverb
+    \endentry
+    \entry{silva2022}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=34752d03e31a1ceedd3a009ffda07bbf}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Uyara\bibnamedelima Ferreira},
+           giveni={U\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5587e690d877d200bb6cb8f693d26e58}{%
+           family={Ferreira},
+           familyi={F\bibinitperiod},
+           given={Deller\bibnamedelima James},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60321e2c89213aa8b7743704b8474f02}{%
+           family={Ambrósio},
+           familyi={A\bibinitperiod},
+           given={Ana\bibnamedelimb Paula\bibnamedelima Laboissière},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c14dcc6fbdac89299aa4fb0f5b5d6da}{%
+           family={Santos\bibnamedelima Oliveira},
+           familyi={S\bibinitperiod\bibinitdelim O\bibinitperiod},
+           given={João\bibnamedelima Lucas},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0,
+           prefix={dos},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \strng{namehash}{4567a38ce39d2ee003a3fd4262d4b2ab}
+      \strng{fullhash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{bibnamehash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{authorbibnamehash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \strng{authornamehash}{4567a38ce39d2ee003a3fd4262d4b2ab}
+      \strng{authorfullhash}{fd1f8d046f54be7a5fc972859fa2c9ed}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educação em Revista (Educ. Pesqui.)}
+      \field{title}{Problemas enfrentados por alunas de graduação em ciência da computação: uma revisão sistemática}
+      \field{volume}{48}
+      \field{year}{2022}
+      \field{pages}{e236643}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1590/S1678-4634202248236643
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1590/S1678-4634202248236643
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1590/S1678-4634202248236643
+      \endverb
+    \endentry
+    \entry{nanal2024_shap}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a766f0e2c24e1cc8e05b56d8e9d180c4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Nan},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76653e39450f8c0603c914937fccb188}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hongyan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9306f07e5839fd21369d3864f191d815}{%
+           family={Dahal},
+           familyi={D\bibinitperiod},
+           given={Ashok},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b7eeae018bcba28226bef56a561842f}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Weiming},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b24161b430375d9f0dc7d88a0db2093c}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7ef2c4dd451f68344469c663ba08382}{%
+           family={Lombardo},
+           familyi={L\bibinitperiod},
+           given={Luigi},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{38ff65b1c9d6ab92cd9acfc24a5a6264}
+      \strng{fullhash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{bibnamehash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{authorbibnamehash}{36fe269c38ec400b3a9613edddc4083d}
+      \strng{authornamehash}{38ff65b1c9d6ab92cd9acfc24a5a6264}
+      \strng{authorfullhash}{36fe269c38ec400b3a9613edddc4083d}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://doi.org/10.1016/j.gsf.2024.101800}}
+      \field{journaltitle}{Geoscience Frontiers}
+      \field{note}{Open access under CC BY-NC-ND 4.0}
+      \field{number}{1}
+      \field{title}{On the use of explainable AI for susceptibility modeling: Examining the spatial pattern of SHAP values}
+      \field{volume}{15}
+      \field{year}{2024}
+      \field{pages}{101800}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.gsf.2024.101800
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,1159 @@
+%
+% Template for RBIE papers in LaTeX
+%
+
+% The above language combination is for this template document only.
+% You should use one of the following:
+\documentclass[english, spanish, brazilian]{RBIEarticle} % for papers in portuguese
+%\documentclass[brazilian, spanish, english]{RBIEarticle} % for papers in english
+%\documentclass[brazilian, english, spanish]{RBIEarticle} % for papers in spanish
+
+% Papers in Portuguese or Spanish may require the following lines:
+\usepackage[utf8]{inputenc} % chooses UTF-8 as the main character set
+\usepackage[T1]{fontenc} % for correct syllable separation in accented words
+\usepackage{amsmath} % for \text{} in math mode
+\usepackage{seqsplit}
+% The next two statements are needed for the example table in this document
+% (i.e. you don't necessarily need them in your own paper)
+\usepackage{colortbl}
+\definecolor{gray}{gray}{.8}
+
+% Added to support [H] float placement
+\usepackage{float}
+
+% Added for custom enumerate labels
+\usepackage{enumitem}
+
+% Added for long tables in appendices or main text
+\usepackage{longtable}
+
+% For professional-quality tables
+\usepackage{booktabs}
+
+% Citations and references (Biblatex)
+\usepackage[style=apa]{biblatex}
+\usepackage{csquotes}
+\addbibresource{references.bib}
+
+% Here goes the paper main title
+\title{Análise de Padrões de Gênero em STEM com Técnicas de Aprendizado de Máquina e Explicabilidade de Modelos}
+
+
+% Título em inglês e espanhol preenchidos conforme template
+\titleinenglish{Gender Patterns Analysis in STEM Using Machine Learning and Model Explainability}
+% \titleinspanish{Análisis de Patrones de Género en STEM con Técnicas de Aprendizaje Automático y Explicabilidad de Modelos}
+
+% Bloco de autores conforme template (exemplo, substitua pelos dados reais na versão final)
+\author{%
+\parbox{8cm}{%
+Autor 1 Nome Completo\\
+Instituição\\
+ORCID: \href{https://orcid.org/0000-0000-0000-0000}{0000-0000-0000-0000}\\
+autor1@email.com
+}
+\parbox{8cm}{%
+Autor 2 Nome Completo\\
+Instituição\\
+ORCID: \href{https://orcid.org/0000-0000-0000-0000}{0000-0000-0000-0000}\\
+autor2@email.com
+}
+}
+
+\Submission{dd/Mmm/yyyy}
+\First_round_notif{dd/Mmm/yyyy}
+\New_version{dd/Mmm/yyyy}
+\Second_round_notif{dd/Mmm/yyyy}
+\Camera_ready{dd/Mmm/yyyy}
+\Edition_review{dd/Mmm/yyyy}
+\Available_online{dd/Mmm/yyyy}
+\Published{dd/Mmm/yyyy}
+
+% Here goes the page heading information
+\heading{Surname, initials Author 1, Surname, initials Author 2 (for 1 to 2 Authors)	\\
+Last author’s surname et al. (for more than 2 authors)
+}{RBIE v.VV – yyyy}
+
+% And finally here goes the citation information
+\parenciteas{Last name, Initials., \ldots \& Last name, Initials.  (Year). Article title in the original language. Revista Brasileira de Informática na Educação, vol, pp-pp. https://doi.org/10.5753/rbie.yyyy.id}
+
+%====================================================================
+%\hyphenpenalty=10000
+%\setcounter{page}{01}
+
+\begin{document}
+\maketitle
+
+% If the manuscript is written in English, then this element must be removed.
+
+% Resumo e palavras-chave em português, itálico, Times 10, justificado, sem recuo especial
+\begin{otherlanguage}{brazilian}
+\begin{abstract}
+\textit{Este trabalho investiga os fatores que influenciam o interesse e a autopercepção de estudantes universitários em relação às áreas de STEM no município de Salgueiro–PE. A pesquisa analisa como elementos psicossociais, educacionais e experiências de pertencimento moldam percepções distintas entre homens e mulheres. Para isso, são utilizadas técnicas de aprendizado de máquina explicável (Random Forest + SHAP) e métodos de clusterização para identificar perfis recorrentes entre os participantes. Os resultados apontam diferenças importantes na forma como cada gênero internaliza estereótipos, enfrenta experiências de exclusão e desenvolve interesse pela área, evidenciando desafios locais que impactam o acesso e a permanência em STEM no Sertão Central de Pernambuco.}
+\\
+\textit{\textbf{Palavras-chave:} STEM; IA explicável; Modelos de Agrupamento; Pertencimento Acadêmico.}
+\end{abstract}
+\end{otherlanguage}
+
+
+% Resumo e palavras-chave em inglês, itálico, Times 10, justificado, sem recuo especial
+\begin{otherlanguage}{english}
+\begin{abstract}
+\textit{This study investigates the factors that influence university students’ interest and self-perception regarding STEM fields in the municipality of Salgueiro, Brazil. The research examines how psychosocial, educational, and belonging-related experiences shape gender-specific perceptions. Explainable machine learning techniques (Random Forest + SHAP) and clustering methods are applied to identify recurring student profiles. The results reveal meaningful differences in how men and women internalize stereotypes, experience exclusion, and develop interest in STEM, highlighting local challenges that affect access and persistence in these fields within the Sertão Central region of Pernambuco.}
+\\
+\textit{\textbf{Keywords:} STEM; Explainable AI; Clustering Models; Academic Belonging.}
+\end{abstract}
+\end{otherlanguage}
+
+% If the manuscript is written in English, then this element must be removed.
+
+% Resumo e palavras-chave em espanhol, itálico, Times 10, justificado, sem recuo especial
+% \begin{otherlanguage}{spanish}
+% \begin{abstract}
+% \textit{Este estudio investiga los factores que influyen en el interés y la autopercepción de los estudiantes universitarios respecto a las áreas STEM en el municipio de Salgueiro, Brasil. El análisis considera experiencias psicosociales, educativas y de pertenencia que moldean percepciones diferenciadas por género. Se aplican técnicas de aprendizaje automático explicable (Random Forest + SHAP) y métodos de agrupamiento para identificar perfiles recurrentes. Los resultados revelan diferencias significativas en cómo hombres y mujeres internalizan estereotipos, experimentan exclusión y desarrollan interés en STEM, destacando desafíos locales que afectan el acceso y la permanencia en estas áreas en el Sertão Central de Pernambuco.}
+% \\
+% \textit{\textbf{Palabras clave:} STEM; IA explicable; Modelos de Agrupamiento; Pertenencia Académica.}
+% \end{abstract}
+% \end{otherlanguage}
+
+\pagebreak
+
+%====================================================================
+
+\section{Introdução}
+% ----------------------------------------------------------
+% ----------------------------------------------------------
+
+De acordo com dados do Censo da Educação Superior de 2023 \parencite{inep2023}, no Brasil, as mulheres representam a maioria tanto entre os ingressantes (59,4\%) quanto entre os concluintes (59,6\%) do Ensino Superior. No entanto, a analise da quantidade de alunos por gênero nos cursos revela um padrão significativo na distribuição de gênero entre as diferentes áreas do conhecimento. Enquanto cursos das áreas de Saúde e Educação apresentam predominância feminina, os cursos de Ciências Exatas e Tecnologias são majoritariamente ocupados por homens.
+
+Apesar de serem maioria no Ensino Superior, a presença feminina permanece concentrada em determinadas áreas. Esse cenário leva à reflexão sobre os motivos pelos quais, mesmo com o avanço no acesso à educação superior pelas mulheres, a sub-representação em campos como Ciência, Tecnologia, Engenharia e Matemática (STEM, na sigla em inglês) ainda persiste. A desigualdade de gênero nessas áreas não parece estar relacionada à ausência de mulheres no ambiente universitário, mas sim a fatores mais profundos que influenciam suas escolhas acadêmicas e profissionais.
+
+Diversos estudos apontam que essas escolhas são moldadas desde cedo por uma combinação de fatores psicológicos \parencite{master2021}, influências familiares \parencite{hsieh2022} e condições socioeconômicas \parencite{morales2021}. Desde a infância, meninas e meninos são expostos a estereótipos que moldam suas percepções sobre si mesmos e determinam expectativas sociais relacionadas ao comportamento e às áreas de interesse \parencite{master2021}. Tais papéis de gênero, incentivados desde a infância, reforçam a ideia de funções distintas para homens e mulheres na sociedade, contribuindo diretamente para a disparidade nas áreas STEM \parencite{mcguire2022}. Esses estereótipos são disseminados em diversos contextos (como familiar, educacional e midiático) sendo reconhecidos como um dos principais agravantes da desigualdade de gênero nessas áreas \parencite{silva2022}.
+
+Além dos estereótipos, o suporte familiar, o ambiente escolar e o contexto socioeconômico exercem grande influência sobre as escolhas e interesses das meninas, podendo desmotivá-las a seguir carreiras nas áreas de Ciência e Tecnologia. Fatores como a necessidade de conciliar trabalho e estudo, a carga horária dos cursos, a valorização de formações mais voltadas ao mercado de trabalho e as diferenças entre as oportunidades disponíveis em cidades do interior e nas capitais também impactam essas decisões. Em muitos casos, as capitais oferecem uma maior variedade de cursos e instituições \parencite{inep2023}, mas também apresentam um custo de vida mais elevado, o que pode representar uma barreira para estudantes de baixa renda.
+
+\section{Questões de Pesquisa}
+
+Este trabalho busca responder às seguintes questões de pesquisa:
+
+\begin{description}
+    \item[QP01] Como fatores psicossociais, familiares, educacionais e socioeconômicos se associam ao interesse por carreiras em STEM, considerando gênero e contexto regional?
+    \item[QP02] Quais variáveis são mais relevantes para diferenciar gênero e interesse por STEM no ensino superior do Sertão Central Pernambucano?
+    \item[QP03] De que forma métodos de IA explicável podem apoiar a compreensão dessas variáveis e subsidiar intervenções educacionais locais?
+\end{description}
+
+\section{Objetivos}
+
+\subsection{Objetivo Geral}
+
+Investigar fatores associados às percepções de pertencimento e exclusão de gênero em áreas STEM entre estudantes universitários do Sertão Central de Pernambuco, por meio de técnicas de aprendizado de máquina explicável e agrupamento de dados.
+
+\subsection{Objetivos Específicos}
+
+\begin{itemize}
+    \item Revisar a literatura sobre desigualdade de gênero em STEM;
+    \item Coletar dados por meio de questionário aplicado a estudantes do ensino superior da região;
+    \item Realizar análise exploratória dos dados;
+    \item Aplicar modelos supervisionados explicáveis para identificar variáveis relevantes;
+    \item Utilizar técnicas de clusterização para identificar perfis de estudantes;
+    \item Interpretar os perfis identificados à luz das percepções de gênero em STEM.
+\end{itemize}
+
+\section{Justificativa}
+
+A pesquisa se justifica pela necessidade de compreender a baixa representatividade feminina em STEM em contextos interioranos, como o Sertão Central de Pernambuco. Ao integrar análise de dados, aprendizado de máquina explicável e identificação de perfis estudantis, o estudo contribui para a compreensão de barreiras e motivações locais relacionadas à escolha por carreiras em STEM.
+
+\section{Organização do Trabalho}
+
+O trabalho está estruturado em cinco capítulos: Introdução; Fundamentação Teórica; Delineamento Metodológico; Resultados; e Conclusões, abordando desde a contextualização do problema até a análise dos achados e proposições para estudos futuros.
+
+
+
+\section{Fundamentação Teórica}\label{fundamentacao}
+
+A fundamentação teórica apresentada neste capítulo tem como objetivo contextualizar os principais fatores que influenciam o interesse e a participação de estudantes nas áreas de STEM, com foco especial nas mulheres. Inicialmente, são discutidos aspectos psicossociais e culturais, como estereótipos de gênero, que moldam percepções de competência e pertencimento desde a infância e podem impactar diretamente as escolhas acadêmicas. Em seguida, abordam-se elementos socioeconômicos, geográficos, familiares e educacionais, reconhecendo que a decisão por uma carreira não decorre de uma única variável, mas da interação entre múltiplas dimensões estruturais e subjetivas.
+
+\section{Determinantes Psicossociais na Escolha de Carreira}
+
+As escolhas de carreira são influenciadas por uma combinação de fatores psicossociais que atuam desde a infância e se intensificam ao longo da formação escolar. Crenças sobre habilidades, expectativas sociais e estereótipos de gênero podem moldar interesses, ambições e o sentimento de pertencimento a determinadas áreas, favorecendo algumas trajetórias enquanto inibem outras.
+
+\subsection{Estereótipos de Gênero e sua Influência nas Escolhas Acadêmicas}
+
+Embora as mulheres representem a maioria dos estudantes do ensino superior brasileiro \parencite{inep2023}, sua presença permanece concentrada em áreas específicas, como saúde e educação. Esse cenário indica que o desafio não está no acesso ao ensino superior, mas nos fatores que orientam a escolha por determinados cursos.
+
+Estudos apontam que estereótipos de gênero exercem influência significativa desde a infância. Segundo \parencite{master2021}, crianças associam áreas de STEM predominantemente aos homens, tanto em termos de interesse quanto de competência. O trabalho diferencia estereótipos relacionados ao interesse — percepção de atratividade de uma área para um gênero — e à habilidade — crença de capacidade natural associada a meninos ou meninas.
+
+A persistência desses estereótipos ao longo da formação escolar é evidenciada por \parencite{mcguire2022}, que identificam sua presença do ensino fundamental ao médio. Os autores observam que meninos tendem a reproduzi-los de forma mais intensa, enquanto meninas o fazem em menor grau, ainda que de forma significativa.
+
+Além disso, \parencite{master2021} demonstram que meninas que internalizam estereótipos sobre STEM apresentam menor interesse por atividades descritas de forma estereotipada como masculinas. Esse afastamento está associado ao sentimento de pertencimento. Um estudo com estudantes de 11 a 14 anos revelou que meninas que representam cientistas de forma estereotipada tendem a sentir menor pertencimento à área de ciência da computação \parencite{opps2022}, reforçando o papel dos estereótipos na construção das preferências acadêmicas.
+
+\subsection{Fatores Socioeconômicos e Geográficos na Escolha Acadêmica}
+
+De acordo com \textcite{park2024}, estudantes de menor nível socioeconômico tendem a enfrentar maiores dificuldades para transformar aspirações elevadas em resultados concretos, pois carecem de recursos e suporte que possibilitem alcançar essas metas. Mesmo quando almejam ocupações de maior prestígio ou renda, suas aspirações nem sempre se convertem em trajetórias acadêmicas ou profissionais viáveis, refletindo limitações impostas pelo contexto econômico e social.
+
+A compreensão do interesse em STEM entre estudantes do Sertão Central de Pernambuco exige considerar as condições socioeconômicas e, sobretudo, as oportunidades educacionais disponíveis na região.
+
+De acordo com o Censo da Educação Superior de 2023 \parencite{inep2023}, o município de Salgueiro oferece 17 cursos superiores presenciais. Desses, cerca de 7 estão diretamente relacionados às áreas de STEM (Ciência, Tecnologia, Engenharia e Matemática). Além disso, 8 cursos têm como foco a formação de professores, sendo ofertados na modalidade de licenciatura. Vale destacar que apenas duas opções de cursos STEM com grau de bacharelado são ofertadas por instituições públicas, o que pode representar uma limitação no acesso a essas áreas estratégicas para o desenvolvimento científico e tecnológico da região. Conforme destacado no Plano Pedagógico do Curso de Ciência da Computação (2021) \footnote{\url{https://portais.univasf.edu.br/ccicomp/curso/projeto-pedagogico-do-curso-ppc}}
+, um dos objetivos de criação do curso é atender às demandas técnicas e tecnológicas atuais e futuras do Sertão Central, contribuindo para o desenvolvimento regional.
+
+
+\subsection{Fatores Familiares na Escolha Acadêmica}
+
+Na revisão bibliográfica realizada por \textcite{gencel2025}, a influência parental foi identificada como um dos principais fatores que contribuem para a baixa representatividade de mulheres hispânicas nas áreas de STEM (Ciência, Tecnologia, Engenharia e Matemática). Observou-se que estudantes que recebem pouco incentivo ou reconhecimento por parte dos pais tendem a desenvolver uma percepção negativa sobre suas próprias habilidades em disciplinas como ciências e matemática, o que pode comprometer seu interesse e desempenho nessas áreas.
+
+Esses dados evidenciam a relevância do papel da família no processo de escolha da carreira acadêmica. Quanto menor o incentivo recebido em determinadas áreas do conhecimento, menor tende a ser a autoconfiança dos estudantes para seguir uma trajetória profissional nessas áreas, uma vez que há uma maior propensão a acreditarem que suas capacidades são inferiores às exigidas.
+
+Além da falta de apoio em determinadas áreas, há também a influência significativa das expectativas familiares sobre o futuro dos estudantes. Em uma revisão bibliográfica realizada por \textcite{arshad2024}, foi evidenciado que, em muitas culturas e contextos sociais, as decisões da família tendem a ter um peso maior do que os próprios desejos do estudante. Em outras palavras, a vontade familiar, em diversos casos, sobrepõe-se às aspirações individuais dos jovens, influenciando diretamente suas escolhas acadêmicas e profissionais.
+
+
+\subsection{Fatores Educacionais na Escolha Acadêmica}
+
+De acordo com o panorama apresentado por \textcite{pugliese}, a educação em STEM no Brasil ainda se configura como um movimento incipiente, com presença limitada na literatura nacional e maior difusão em escolas privadas e iniciativas de organizações não governamentais. Quando implementado, o modelo frequentemente assume o caráter de tendência importada, orientada por demandas de mercado, em detrimento de propostas pedagógicas contextualizadas às realidades locais.
+
+Essa abordagem contribui para o afastamento de estudantes, especialmente da rede pública, uma vez que o ensino pouco dialoga com seus contextos sociais e com as desigualdades estruturais que condicionam o acesso ao conhecimento. Na ausência de estratégias inclusivas, o ensino de STEM pode reforçar barreiras preexistentes, em vez de reduzi-las.
+
+No âmbito da trajetória acadêmica, a relação de mentoria emerge como um fator educacional relevante. O estudo de \textcite{morales2021} evidencia que discordâncias entre mentor e mentorado em termos de gênero, raça/etnia e status de primeira geração impactam a intenção de seguir para a pós-graduação e a produtividade acadêmica. Embora a discordância de gênero esteja associada a um aumento na intenção de pós-graduação entre estudantes latinos, observa-se que estudantes Latinas pareadas com mentores de gênero distinto foram significativamente menos propensas a apresentar trabalhos em conferências. Ademais, discordâncias de raça/etnia e, sobretudo, de status de primeira geração mostraram-se associadas à redução da intenção de prosseguir na pós-graduação, indicando que a similaridade de experiências pode atuar como fator facilitador no percurso acadêmico.
+
+
+\section{Técnicas de Agrupamento como Estratégia de Mapeamento de Perfis}
+
+A análise de agrupamento (\textit{clustering}) é uma técnica de mineração de dados voltada à identificação de padrões e estruturas latentes, organizando objetos em grupos internamente semelhantes e externamente distintos. Trata-se de uma abordagem de aprendizado não supervisionado, na qual não há rótulos prévios, sendo particularmente útil quando a estrutura dos dados é desconhecida \parencite{han2011datamining}. A similaridade entre os objetos é avaliada a partir de seus atributos, com o uso de medidas de distância.
+
+No contexto educacional, o agrupamento tem sido amplamente utilizado para a construção de perfis. \textcite{oliveira2022}, por exemplo, aplicam técnicas de clusterização para identificar padrões de engajamento de estudantes em ambientes de aprendizagem online, enquanto \textcite{martins2021} demonstram sua aplicabilidade na identificação de perfis de risco entre adolescentes a partir de variáveis sociodemográficas, comportamentais e de saúde. Esses estudos evidenciam o potencial da técnica para segmentar populações heterogêneas e apoiar análises interpretativas.
+
+Entre os métodos de agrupamento, destaca-se a clusterização hierárquica, que organiza os dados em uma estrutura em forma de árvore, denominada dendrograma \parencite{han2011datamining}. Essa abordagem permite visualizar relações de similaridade em diferentes níveis de granularidade e não exige a definição prévia do número de clusters. Os métodos hierárquicos podem ser aglomerativos (\textit{bottom-up}) ou divisivos (\textit{top-down}), sendo o primeiro o mais utilizado em aplicações empíricas.
+
+Os métodos hierárquicos aglomerativos diferenciam-se pelo critério de ligação (\textit{linkage}) adotado. Critérios clássicos, como \textit{single}, \textit{complete}, \textit{average} e \textit{centroid linkage}, baseiam-se em diferentes formas de calcular a distância entre clusters, resultando em estruturas mais alongadas, compactas ou intermediárias \parencite{han2011datamining}. Em contraste, o método de Ward fundamenta-se na minimização da variância intracluster, selecionando a fusão que provoca o menor aumento na dispersão interna \parencite{randriamihamison2021_hac}. Essa característica tende a produzir clusters mais equilibrados, coesos e interpretáveis.
+
+A definição do número adequado de clusters constitui uma etapa crítica da análise. Entre os métodos mais utilizados, destaca-se o Método do Cotovelo, que avalia a redução do erro interno à medida que o número de clusters aumenta \parencite{shi2021_elbow}. A escolha baseia-se na identificação de um ponto de inflexão na curva de erro, que representa um compromisso entre simplicidade e qualidade do agrupamento. Apesar de sua ampla utilização, o método apresenta limitações quando o formato da curva não evidencia claramente o cotovelo, tornando a decisão parcialmente subjetiva \parencite{shi2021_elbow}.
+
+
+
+
+\section{Explicabilidade e Interpretabilidade em Modelos de AM}
+
+Explainable Artificial Intelligence (XAI) refere-se à capacidade de sistemas de inteligência artificial fornecerem explicações claras e compreensíveis sobre seus processos de decisão. Segundo o relatório \textit{EDPS TechDispatch on Explainable Artificial Intelligence} \parencite{edps_xai}, muitos modelos modernos, especialmente os baseados em aprendizagem profunda, operam como “caixas-pretas”, dificultando a compreensão de sua lógica interna. Essa opacidade pode ocultar vieses, erros ou correlações espúrias, gerando riscos para indivíduos afetados por decisões automatizadas. Nesse contexto, a XAI busca promover transparência, interpretabilidade e accountability, permitindo compreender competências do sistema, justificar decisões específicas e revelar aspectos relevantes do processo decisório.
+
+Os princípios de transparência, interpretabilidade e explicabilidade são centrais para o desenvolvimento de sistemas de Inteligência Artificial responsáveis. Conforme o mesmo relatório \parencite{edps_xai}, a transparência diz respeito à compreensão do funcionamento geral do sistema, sua finalidade e limitações; a interpretabilidade refere-se à capacidade humana de entender as relações entre entradas e saídas do modelo; e a explicabilidade envolve a apresentação de justificativas claras e contextualizadas para decisões específicas tomadas pelo sistema.
+
+Entre as técnicas de explicabilidade, destacam-se os valores SHAP (SHapley Additive exPlanations), baseados na teoria dos valores de Shapley, que permitem quantificar a contribuição individual de cada variável para a predição de um modelo \parencite{nanal2024_shap}. Essa abordagem possibilita decompor a saída do modelo em efeitos atribuíveis a cada atributo, fornecendo explicações consistentes tanto no nível global quanto no nível individual, contribuindo para a transparência e a interpretabilidade no contexto da XAI.
+
+O algoritmo \textit{Random Forest}, proposto por \textcite{breiman2001_random_forests}, é um método de aprendizado supervisionado baseado na combinação de múltiplas árvores de decisão treinadas a partir de amostras aleatórias dos dados e subconjuntos aleatórios de atributos. Essa dupla aleatoriedade reduz a correlação entre as árvores, aumenta a robustez do modelo e o torna menos suscetível ao \textit{overfitting}. O método utiliza ainda amostras \textit{out-of-bag} (OOB) como mecanismo de validação interna, permitindo estimar o desempenho do modelo sem a necessidade de um conjunto externo de teste.
+
+A partir das amostras OOB, o Random Forest fornece uma medida de importância das variáveis baseada no aumento do erro quando os valores de um atributo são permutados \parencite{breiman2001_random_forests}. Embora esse procedimento ofereça uma visão global da relevância dos atributos, ele não permite compreender como cada variável influencia predições específicas.
+
+Para aprofundar essa análise, o Random Forest pode ser combinado com os valores SHAP, ampliando a interpretabilidade do modelo \parencite{nanal2024_shap}. No caso de modelos baseados em árvores, os valores SHAP podem ser calculados de forma eficiente por meio do TreeExplainer, proposto por \textcite{lundberg2020_treeexplainer}. Esse método explora diretamente a estrutura das árvores de decisão, permitindo o cálculo exato de valores de Shapley com custo computacional viável, preservando propriedades fundamentais como consistência e fidelidade local.
+
+Ao utilizar a estrutura hierárquica das árvores, o TreeExplainer supera limitações de métodos heurísticos específicos para árvores e de abordagens modelo-agnósticas baseadas em amostragem, que podem apresentar inconsistência ou alta variância \parencite{lundberg2020_treeexplainer}. Dessa forma, o método possibilita interpretar de maneira confiável a contribuição individual de cada atributo, mesmo em modelos compostos por centenas de árvores.
+
+Enquanto as importâncias tradicionais do Random Forest fornecem apenas uma visão agregada das variáveis mais relevantes, os valores SHAP permitem compreender não apenas a magnitude, mas também o sentido (positivo ou negativo) da influência de cada atributo em predições individuais, além de revelar padrões locais e interações específicas entre variáveis \parencite{lundberg2020_treeexplainer}.
+
+Assim, a integração entre o Random Forest e os valores SHAP resulta em uma análise interpretativa mais completa e robusta, alinhada às diretrizes contemporâneas de Explainable Artificial Intelligence. Essa combinação permite identificar variáveis globalmente relevantes e, simultaneamente, compreender como elas contribuem para cada previsão, fortalecendo a transparência e a confiabilidade do processo de modelagem.
+
+
+
+\section{Trabalhos correlatos}\label{correlatos}
+
+Esta seção apresenta estudos que dialogam diretamente com o tema desta pesquisa, destacando abordagens metodológicas, contextos educacionais e resultados que contribuem para compreender o interesse e a participação de estudantes em áreas de STEM.
+
+\subsection{Análise de Dados na Educação e Estudos sobre Perfil de Estudantes}
+
+A análise de dados educacionais tem se consolidado como uma abordagem relevante para compreender o comportamento, o desempenho e as trajetórias acadêmicas dos estudantes, possibilitando decisões institucionais baseadas em evidências. O uso de grandes bases de dados e técnicas analíticas avançadas permite identificar padrões, tendências e perfis de estudantes, contribuindo para a melhoria da qualidade do ensino e para a personalização de estratégias educacionais.
+
+Nesse contexto, \textcite{guimaraes2023} destacam que o avanço das tecnologias digitais ampliou significativamente a coleta e o processamento de dados educacionais, viabilizando a aplicação de métodos como análise preditiva e aprendizado de máquina para apoiar a gestão e o planejamento educacional. De forma complementar, \textcite{oliveira2023} analisam dados de diferentes bases nacionais e evidenciam mudanças relevantes no perfil dos estudantes de graduação no Brasil entre 2001 e 2015, indicando um processo de democratização do acesso ao ensino superior, especialmente com o aumento da participação de estudantes negros e de baixa renda.
+
+Já \textcite{schel2025} aplicam a Análise de Perfis Latentes para identificar diferentes perfis de autorregulação da aprendizagem em estudantes de formação docente, revelando grupos distintos com níveis variados de competências cognitivas, metacognitivas e de regulação de recursos. Esses estudos reforçam o potencial da análise de dados para a identificação de perfis estudantis e para a compreensão de fatores que influenciam o percurso acadêmico.
+
+
+\subsection{Fatores determinantes no interesse e autopercepção em STEM}
+
+A literatura científica aponta para diversos fatores que determinam o interesse e a autopercepção de estudantes em STEM, especialmente entre mulheres. Estes fatores podem ser sintetizados em três dimensões principais:
+
+\textbf{Estereótipos de gênero e identidade:} Estudos demonstram que estereótipos de gênero associados às áreas de STEM se formam desde a infância e moldam significativamente as escolhas acadêmicas e profissionais ao longo do tempo \parencite{master2021, mcguire2022}. Meninas tendem a internalizar estas crenças sobre competência e pertencimento, resultando em menor interesse por atividades descritas como masculinas \parencite{opps2022}. Mesmo quando apresentam desempenho matemático semelhante ao dos meninos, meninas demonstram menor identidade e autoeficácia matemática \parencite{bohrnstedt2024}. A evasão de mulheres em computação está particularmente ligada a estereótipos, discriminação e baixo sentimento de pertencimento \parencite{silva2022}.
+
+\textbf{Influência familiar e expectativas parentais:} O papel da família mostra-se determinante na formação do interesse em STEM. As expectativas e encorajamento dos pais, especialmente dos pais homens, influenciam significativamente o autoconceito matemático das crianças \parencite{feige2025}. Pais com formação científica podem oferecer uma visão mais realista e crítica da ciência, expondo seus filhos a uma compreensão mais profunda das incertezas e da natureza criativa do trabalho científico \parencite{emran2020}. A ausência de incentivo familiar é um dos principais obstáculos ao interesse de meninas em computação \parencite{menezes2021}.
+
+\textbf{Modelos femininos e representatividade:} A presença de modelos femininos em STEM emerge como um fator facilitador crucial. A maior exposição de alunas a professoras de STEM no ensino médio está associada a um aumento na matrícula em cursos universitários da área \parencite{dulce2022}. Interações com educadoras mulheres em espaços informais de ciência aumentam o interesse de meninas por matemática e reduzem estereótipos de que meninos são naturalmente mais capazes \parencite{mcguire2021}. Iniciativas como oficinas, projetos e parcerias com universidades demonstram potencial para reverter o cenário de baixa representatividade feminina em computação desde o ensino médio \parencite{menezes2021}.
+
+Adicionalmente, mulheres universitárias frequentemente enfrentam maiores dificuldades psicossociais, menor autonomia e problemas de saúde mental durante o processo de aprendizagem em comparação aos homens \parencite{elvirazorzo2025}, indicando que além dos fatores cognitivos e sociais, questões relacionadas ao bem-estar psicológico e ao ambiente acadêmico também influenciam a permanência e o sucesso em áreas de STEM.
+
+
+
+
+\section{Resultados}\label{resultados}
+
+\section{Caracterização da Amostra e Análise Exploratória dos Dados}
+
+A pesquisa foi desenvolvida por meio da aplicação de um questionário estruturado, aplicado entre os dias 27 de agosto à 26 de setembro de 2025, direcionado a estudantes do Ensino Superior público da cidade de Salgueiro, localizada no Sertão Central de Pernambuco. Os respondentes eram vinculados às instituições UNIVASF, IF Sertão-PE e UPE, todas com campus em Salgueiro. Ao todo, foram obtidas 88 respostas válidas, sendo 60 respondestes do gênero masculino e 28 do gênero feminino, constituindo a base de dados utilizada nas análises subsequentes. O instrumento contemplou questões voltadas à trajetória de interesse dos respondentes em áreas STEM, tanto ao longo do tempo quanto no momento atual, bem como perguntas que investigavam fatores associados ao afastamento (ou permanência) nessas áreas. Além disso, o questionário abrangeu aspectos relacionados às motivações que influenciaram a escolha do curso superior escolhido e incluiu variáveis demográficas, como sexo, escolaridade dos pais, entre outras. 
+No Apêndice~\ref{apendiceA}, encontra-se a estrutura de perguntas e opções de respostas das principais perguntas do questionário aplicado.
+
+Para as etapas de modelagem e clusterização, foi realizado um tratamento prévio dos dados com o objetivo de garantir consistência, comparabilidade e alinhamento teórico com a literatura sobre interesse em STEM. Inicialmente, foram selecionadas apenas as variáveis diretamente relacionadas aos fatores identificados na revisão bibliográfica como influentes no interesse ou desinteresse por áreas STEM, tais como percepções de pertencimento, apoio familiar e escolar, histórico de interesse, experiências de exclusão e indicadores de estereótipos de gênero. Essa seleção teve como finalidade evitar que variáveis não relacionadas ao fenômeno investigado interferissem na formação dos clusters. Em seguida, as variáveis ordinais foram codificadas respeitando a ordem natural de suas categorias, enquanto os atributos nominais foram convertidos por meio de Label Encoding (técnica que substitui cada categoria por um número inteiro, permitindo que variáveis categóricas sejam utilizadas por algoritmos que exigem entradas numéricas). Após garantir que todos os valores estivessem em formato numérico, foi aplicado o método de normalização Min–Max em todas as colunas, exceto a variável alvo “gender”, pois já se encontrava com valores limitados à 0 e 1, de modo a preservar a proporcionalidade entre escalas e evitar distorções nas distâncias utilizadas pelos algoritmos de agrupamento. O conjunto final de dados, contendo apenas as variáveis selecionadas e devidamente tratadas, foi então utilizado para as análises e métodos de clusterização apresentados nos capítulos seguintes.
+
+\begin{figure}[H]
+    \centering
+    \caption{Número de respondentes por curso}
+    \includegraphics[width=0.7\textwidth]{images/graficos_exploratoria/grafico_coursename.png}
+    \label{fig:grafico_coursename}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \caption{Número de respondentes por área geral do curso}
+    \includegraphics[width=0.7\textwidth]{images/graficos_exploratoria/grafico_courseareageneral.png}
+    \label{fig:grafico_courseareageneral}
+\end{figure}
+
+
+
+
+\section{Modelo de Classificação e Análise das Variáveis mais Importantes}
+
+\subsection{Análise com ambos os gêneros}
+
+Para esta etapa da análise, foi realizada uma seleção prévia de variáveis, mantendo-se apenas aquelas diretamente relacionadas a STEM e aos fatores identificados na literatura como influenciadores do interesse por carreiras nessa área. Essa filtragem inicial teve o objetivo de garantir que o modelo analisasse exclusivamente os elementos associados ao interesse em STEM, permitindo que a interpretação com SHAP refletisse apenas esses fatores específicos, sem interferência de variáveis externas ao fenômeno investigado. Além disso, considerando o número reduzido de respondentes (n = 88), optou-se por trabalhar com apenas oito variáveis, selecionadas pelo maior nível de importância dado a análise realizado pelo RF, assegurando maior estabilidade nas estimativas e evitando sobreajuste.
+
+Após a definição desse subconjunto de variáveis, o conjunto de dados foi carregado e a variável-alvo \textit{gender} foi separada das demais variáveis explicativas selecionadas. Em seguida, os dados foram divididos em treino e teste, e um modelo de \textit{Random Forest Classifier} foi ajustado com base nesse conjunto filtrado, com o objetivo de predizer a probabilidade de cada respondente pertencer ao gênero feminino. 
+
+Uma vez treinado, o modelo foi interpretado por meio dos valores SHAP aplicados sobre as amostras de teste, permitindo identificar de forma transparente como cada um desses fatores relacionados ao interesse por STEM contribui para as predições da variável \textit{gender}. No gráfico de SHAP resultante, valores mais vermelhos indicam maior probabilidade de o respondente ser do gênero feminino, enquanto valores mais azuis indicam menor probabilidade, ou seja, maior associação com o gênero masculino.
+
+A análise inicial foi conduzida utilizando a base completa de respondentes, sem separação por gênero. O gráfico de SHAP oferece uma visão global dos principais fatores que distinguem respondentes do gênero feminino e masculino, permitindo observar tanto a relevância relativa de cada variável quanto a direção de seus efeitos.
+No Apêndice~\ref{apendiceC}, encontra-se a tabela de tradução das features utilizadas neste gráfico, facilitando a compreensão dos termos técnicos empregados.
+
+
+No gráfico de interpretação de SHAP, como mostrado na Figura \ref{fig:shap_geral_gender}, os pontos são coloridos conforme o valor original da feature: valores altos são representados na cor vermelha, enquanto valores baixos são representados em azul. No caso da variável alvo “gênero”, valores mais vermelhos indicam maior probabilidade de o respondente ser do gênero feminino, enquanto pontos mais azuis indicam maior probabilidade de pertencer ao gênero masculino. Essa distinção visual permite compreender a direção das relações entre as variáveis explicativas e a probabilidade de o modelo predizer um determinado gênero.
+
+\begin{figure}[H]
+  \centering
+  \caption{Gráfico de SHAP para o modelo de classificação de gênero}
+  \includegraphics[width=0.8\textwidth]{images/geral_stem/shap2.png}
+  \label{fig:shap_geral_gender}
+\end{figure}
+
+A variável \textbf{feelingExcludedTech} foi a variável mais relevante para distinguir gêneros. Valores mais altos de \textit{feelingExcludedTech} estão fortemente associados ao gênero feminino, indicando que meninas relatam maior sensação de exclusão em áreas de tecnologia. Valores baixos da variável tendem a associar-se ao público masculino, o que reforça achados da literatura sobre experiências diferenciadas de inclusão em áreas de tecnologia.
+
+
+Na análise da vaiável \textbf{activityGenderRestriction} valores altos indicam que a pessoa já deixou de realizar atividades por questões de gênero. Observa-se maior frequência de respostas elevadas entre meninas, embora alguns meninos também reportem valores altos, possivelmente por interpretação mais ampla da pergunta. Essa variável destaca diferenças de percepção sobre barreiras sociais relacionadas a gênero.
+
+
+Para a variável \textbf{professionsByGenderOpinion} valores altos refletem maior concordância com a ideia de que algumas profissões são mais adequadas a um gênero. Valores elevados foram mais associados a meninos, enquanto valores baixos foram mais frequentes entre meninas. Isso indica que meninas tendem a rejeitar estereótipos profissionais com maior intensidade.
+
+
+Considerando a variável \textbf{feltSTEMNotForMeEver} Valores altos indicam que o respondente já sentiu que STEM não era para ele/ela. No gráfico, observa-se que respostas elevadas estão concentradas no gênero feminino, sugerindo que meninas apresentam maior tendência a se afastar de STEM em algum momento, reforçando questões de pertencimento e autoconfiança.
+
+
+A variável \textbf{stemCareerInterest} mostra a disposição em seguir carreiras em STEM. Curiosamente, valores médios ou baixos aparecem mais associados a meninas, enquanto meninos tendem a indicar interesse mais intenso. Essa diferença pode refletir fatores de autoconfiança ou percepção de oportunidade em STEM.
+
+
+Valores mais altos para a variável \textbf{admiredExactTeachersGender} indicam que o respondente admira professores de um gênero específico. Pontos vermelhos (maior probabilidade de feminino) concentram-se em respostas indicando admiração por professores do gênero feminino ou ambos, sugerindo que meninas tendem a reconhecer figuras de autoridade em diferentes gêneros, enquanto meninos apresentam tendência a admirarem professores de exatas do gênero masculino ou nenhum professor.
+
+
+A variável \textbf{schoolExactInterestByGender} mede a percepção dos estudantes em relação a quem possui maior interesse em certas matérias conforme o gênero. Meninas (pontos vermelhos) tendem a relatar que meninos possuem mais interesse ou não veem diferença, enquanto os meninos tendem a relatar que meninas possuem mais interesse nessas disciplinas. 
+
+
+Valores mais altos da variável \textbf{familySchoolPerformanceValue} indicam maior valorização familiar do desempenho escolar. Muitas das meninas tendem a apresentar valores mais baixos dessa variável, indicando que sentem menor valorização familiar em relação ao desempenho escolar, enquanto meninos tendem a apresentar valores mais altos, sugerindo maior reconhecimento familiar.
+
+
+A análise das oito variáveis selecionadas mostra um padrão consistente: características relacionadas à exclusão percebida, restrições por gênero, experiências passadas e incentivo familiar estão fortemente associadas ao gênero feminino. Esse padrão reforça evidências da literatura sobre a influência de fatores sociais e psicológicos na decisão de meninas e meninos de se engajar em carreiras STEM.
+
+\subsection{Análise Comparativa por Gênero: Modelos para Mulheres e Homens}
+
+Com o objetivo de aprofundar a compreensão das diferenças de gênero associadas ao interesse por carreiras em STEM, os dados foram segmentados por gênero e, para cada grupo, foi treinado um modelo de Random Forest para prever a capacidade do estudante de se imaginar atuando profissionalmente em áreas STEM. A interpretação dos modelos foi realizada por meio de gráficos individuais de SHAP.
+
+Observa-se que o gráfico referente ao modelo masculino (Figura \ref{fig:shap_masculino_future}) apresenta maior dispersão e diversidade de pontos em comparação ao feminino (Figura \ref{fig:shap_feminino_future}), reflexo da maior quantidade de respostas de estudantes do gênero masculino. Esse desequilíbrio amostral resulta em maior variabilidade visual no modelo masculino.
+
+Em ambos os modelos, o interesse prévio em STEM figura entre as variáveis mais influentes na previsão do alvo, indicando que afinidade e identificação com a área estão fortemente associadas à capacidade de se visualizar em uma carreira STEM. De forma semelhante, a importância atribuída ao reconhecimento acadêmico por parte de professores aparece entre as principais variáveis nos dois modelos, sugerindo que incentivo e valorização docente contribuem positivamente para essa percepção, independentemente do gênero.
+
+Destaca-se a variável \textit{feltSTEMNotForMe}, que surge como a terceira mais relevante no modelo feminino e apenas a quinta no masculino. Esse resultado indica que o sentimento de que STEM “não é para si” exerce impacto mais acentuado sobre a autopercepção das mulheres, reforçando achados anteriores de que percepções de exclusão são particularmente determinantes para esse grupo.
+
+No modelo masculino, a variável relacionada à opinião sobre profissões por gênero aparece como a segunda mais importante. A análise de SHAP indica que estudantes do gênero masculino que conseguem se imaginar em carreiras STEM tendem a reproduzir menos estereótipos de gênero, enquanto aqueles com menor identificação com a área demonstram maior adesão a tais estereótipos.
+
+Outra diferença relevante refere-se à variável \textit{feelingExcludedTech}, presente entre as mais importantes no modelo masculino, mas ausente no feminino. Isso se explica pela baixa variabilidade dessa percepção entre as mulheres, já que a maioria, inclusive aquelas que gostam de STEM, relata algum nível de exclusão em contextos tecnológicos. Entre os homens, por outro lado, essa variável apresenta maior variabilidade, aumentando seu poder discriminativo no modelo.
+
+Por fim, no modelo feminino destaca-se a variável \textit{admiredExactTeacherGender}, inexistente entre as mais relevantes no modelo masculino. Meninas que conseguem se enxergar em carreiras STEM tendem a admirar professoras de exatas ou docentes de ambos os gêneros, enquanto aquelas com menor clareza quanto ao futuro em STEM tendem a admirar professores homens ou não indicar admiração específica.
+
+\begin{figure}[H]
+  \centering
+  \caption{Gráfico de SHAP para o modelo de classificação sobre visão de futuro em STEM – Feminino}
+  \includegraphics[width=0.8\textwidth]{images/feminino_stem/shap2.png}
+  \label{fig:shap_feminino_future}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \caption{Gráfico de SHAP para o modelo de classificação sobre visão de futuro em STEM – Masculino}
+  \includegraphics[width=0.8\textwidth]{images/masculino_stem/shap2.png}
+  \label{fig:shap_masculino_future}
+\end{figure}
+
+
+
+\section{Formação e Interpretação dos Grupos}
+
+Após a identificação das oito variáveis mais relevantes pelo modelo Random Forest com SHAP na análise geral, procedeu-se à formação de grupos (\textit{clusters}) utilizando a técnica de \textit{clustering} hierárquico. O objetivo desta etapa foi verificar se os respondentes apresentavam padrões semelhantes de comportamento ou percepção, e se esses padrões permitiam a formação de perfis distintos de estudantes.
+
+As oito \textit{features} utilizadas como base para essa etapa foram: \textit{feelingExcludedTech}, \textit{activityGenderRestriction}, \textit{professionsByGenderOpinion}, \textit{feltSTEMNotForMeEver}, \textit{stemCareerInterest}, \textit{admiredExactTeachersGender}, \textit{schoolExactInterestByGender} e \textit{familySchoolPerformanceValue}. Essas variáveis foram selecionadas por representarem os fatores mais importantes para diferenciação entre os gêneros na análise anterior, o que justificou sua utilização como descritores dos possíveis perfis.
+\subsection{Construção da Estrutura Hierárquica}
+Para a formação dos grupos foi aplicado o método hierárquico aglomerativo com ligação de Ward, que busca minimizar a variância interna durante a junção dos grupos. O dendrograma resultante, apresentado na Figura \ref{fig:dendrograma}, permite visualizar a forma como as amostras se agrupam ao longo do processo de fusão, bem como as distâncias às quais as junções ocorrem.
+
+Ao observar o dendrograma, nota-se a presença de dois grandes blocos claramente separados, o que já indica a possibilidade de existência de dois grupos bem definidos entre os respondentes. A separação visual observada no gráfico sugere que os estudantes apresentam dois padrões predominantes de respostas nas variáveis analisadas.
+\begin{figure}[H]
+  \centering
+
+  \caption{Dendrograma da Análise de Clusters Hierárquica}
+  \includegraphics[width=0.7\textwidth]{images/geral_stem/dendrograma2.png}
+  \label{fig:dendrograma}
+\end{figure}
+\subsection{Determinação do Número Ideal de Clusters}
+
+Para corroborar a indicação visual do dendrograma, aplicou-se o método do cotovelo, conforme a Figura \ref{fig:cotovelo}. A análise da soma das variâncias intra-grupo revelou uma queda acentuada ao se passar de um para dois clusters, seguida de uma redução significativamente menor a partir de três grupos. Esse comportamento caracteriza o “cotovelo” clássico no ponto correspondente a dois clusters. 
+
+\begin{figure}[H]
+  \centering
+  \caption{Análise do Cotovelo para Determinação do Número de Clusters}
+  \includegraphics[width=0.7\textwidth]{images/geral_stem/cotovelo2.png}
+  \label{fig:cotovelo}
+\end{figure}
+\subsection{Estrutura e Tamanho dos Clusters}
+
+Os dois grupos formados apresentam tamanhos distintos: o \textbf{Cluster 1} com 25 participantes e o \textbf{Cluster 2} com 63 participantes. A distribuição de gênero indica uma diferença marcante entre os grupos: o Cluster 1 possui maioria masculina (21 homens e apenas 4 mulher), enquanto o Cluster 2 apresenta uma composição mais equilibrada (24 mulheres e 39 homens). Esse desequilíbrio sugere, desde o início, que os clusters podem refletir diferenças de percepção associadas ao gênero e potencialmente relacionadas às barreiras ou estímulos vinculados ao interesse por STEM.
+
+\subsection{Interpretação dos Perfis Identificados}
+
+A Tabela no Apêndice~\ref{apendiceB} (resultante dos cruzamentos das variáveis com os clusters) permite visualizar as características de cada grupo.
+
+
+\subsubsection*{Cluster 1: Perfil com maior interesse e engajamento em STEM }
+
+
+
+O Cluster 1, reunindo 25 pessoas no total, apresenta os seguintes padrões:
+
+\begin{itemize}
+\item Possui 35\% dos respondestes do gênero masculino e pouco mais de 14\% do gênero feminino, indicando predominância masculina proporcionalmente;
+\item Menor percepção de exclusão (\textit{feelingExcludedTech}) e menor influência de restrições por gênero (\textit{activityGenderRestriction});
+\item Menor concordância com estereótipos de gênero em profissões (\textit{professionsByGenderOpinion}) e apreciação mais equilibrada de professores (\textit{admiredExactTeachersGender});
+\item Maior histórico de sentimento de STEM “para mim” (\textit{feltSTEMNotForMeEver} concentra-se em níveis mais altos, indicando que muitos se sentiram aptos à área) e maior interesse declarado em seguir carreira em STEM (\textit{stemCareerInterest}) e percepção mais positiva do desempenho familiar (\textit{familySchoolPerformanceValue}).
+\end{itemize}
+
+Esse perfil indica maior engajamento, interesse consolidado em STEM e menor percepção de barreiras ou estereótipos de gênero, compatível com o equilíbrio de gênero observado no cluster.
+
+
+\subsubsection*{Cluster 2: Perfil mais sensível à exclusão e menor engajamento em STEM}
+
+O Cluster 2, reunindo 63 pessoal no total, apresenta as seguintes características:
+
+\begin{itemize}
+  \item Possui 65\% dos respondestes do gênero masculino e quase 86\% do gênero feminino, indicando predominância feminina proporcionalmente;
+\item Valores elevados em \textit{feelingExcludedTech} e \textit{feltSTEMNotForMeEver}, indicando maior percepção de exclusão em ambientes de tecnologia e maior restrição de atividades por gênero;
+\item Maior concordância com estereótipos de profissões (\textit{professionsByGenderOpinion}) e certa valorização de professores do gênero predominante (\textit{admiredExactTeachersGender});
+\item Menor interesse prévio por STEM (\textit{feltSTEMNotForMeEver} indica que poucos se sentiram excluídos permanentemente, mas ainda existe percepção de barreira) e menor interesse declarado em seguir carreira em STEM (\textit{stemCareerInterest} apresenta concentração em níveis intermediários);
+\item Percepção intermediária de desempenho familiar (\textit{familySchoolPerformanceValue}).
+\end{itemize}
+
+Esse perfil sugere um grupo com maior sensibilidade a barreiras de gênero e percepções de exclusão em STEM, com engajamento intermediário, refletindo a predominância feminina no cluster.
+
+\subsection{Síntese Interpretativa dos Grupos}
+
+Os resultados confirmam que a segmentação em dois clusters reflete diferenças estruturais relevantes entre os estudantes, especialmente no que diz respeito a interesse por STEM, percepção de exclusão e internalização de estereótipos de gênero.
+
+O \textbf{Cluster 2} é caracterizado por maior sensibilidade a barreiras de gênero e menor engajamento em STEM, com maior presença feminina proporcionalmente (cerca de 86\% das resopondentes femininas encontram-se nesse cluster), enquanto o \textbf{Cluster 1} demonstra maior motivação, interesse consolidado e menor percepção de restrições de gênero, com predominância da presença masculina (cerca de 35\%, enquanto a presença feminina é marcada nesse cluster com apenas 14\%).
+
+\subsection{Visualização Comparativa dos Perfis por Cluster}
+
+A Figura~\ref{fig:radar_clusters} apresenta um gráfico do tipo radar com as médias normalizadas das oito \textit{features} utilizadas na clusterização. O gráfico evidencia as divergências entre os clusters:
+
+\begin{itemize}
+  \item \textbf{Cluster 1}: valores mais altos em \textit{stemCareerInterest} e \textit{familySchoolPerformanceValue}, evidenciando maior interesse em STEM e suporte familiar mais consistente.
+\item \textbf{Cluster 2}: valores mais altos em \textit{feelingExcludedTech}, \textit{feltSTEMNotForMeEver} e \textit{professionsByGenderOpinion}, indicando maior percepção de exclusão e estereótipos de gênero;
+\end{itemize}
+
+O gráfico permite compreender de forma intuitiva a estrutura e as diferenças qualitativas entre os grupos, reforçando os padrões observados nas análises numéricas e na segmentação hierárquica.
+
+\begin{figure}[H]
+    \centering
+    \caption{Gráfico de radar comparativo entre os clusters}
+    \includegraphics[width=0.8\textwidth]{images/geral_stem/aranha2.png} % Ensure this file exists at this path, or update the filename/path accordingly
+    \label{fig:radar_clusters}
+\end{figure}
+
+Embora o Cluster 1 concentre percentualmente uma maioria de estudantes do gênero masculino (21), observa-se que, em termos absolutos, a maior parte dos meninos encontra-se no Cluster 2 (39). Essa distribuição suscita a hipótese de que a segmentação observada possa estar associada não apenas a questões individuais, mas também a possíveis fatores contextuais — entre eles, aspectos regionais ou sociais — que poderiam influenciar o agrupamento dos perfis. Tal possibilidade reforça a relevância de considerar o recorte geográfico na análise, bem como a pertinência de replicar o estudo em outras realidades, como centros urbanos ou capitais, de modo a verificar se padrões semelhantes emergem em contextos distintos. Além disso, os resultados indicam que tanto meninos quanto meninas do sertão manifestam sentimentos de exclusão em relação às áreas de STEM, o que sugere desafios compartilhados que vão além da dimensão de gênero. Nesse cenário, iniciativas voltadas à inclusão, ao fortalecimento de instituições de ensino superior e à expansão do acesso à tecnologia podem constituir estratégias relevantes para aproximar a região das demandas contemporâneas e ampliar oportunidades acadêmicas e profissionais para os jovens.
+
+
+
+\printbibliography
+%See the guidelines for metadata and references:
+%https://sol.sbc.org.br/journals/index.php/rbie/libraryFiles/downloadPublic/71
+
+\clearpage
+\section*{Apêndice A: Estrutura das perguntas}\label{apendiceA}
+
+
+\begin{center}
+	\textbf{Legenda:} Quando indicado "Escala Likert", as opções de resposta são: 
+	\textit{Discordo completamente, Discordo, Nem concordo nem discordo, Concordo, Concordo completamente}.
+
+
+\footnotesize
+\begin{longtable}{|p{6.0cm}|p{2.1cm}|p{3.0cm}|p{4.0cm}|}
+
+\caption{Fichamento das questões das features identificadas pelas análises com Random Forest e SHAP values} \\
+\hline
+\rowcolor{gray} \multicolumn{1}{|c|}{\textbf{Questionamento}} & \multicolumn{1}{c|}{\textbf{Tipo}} & \multicolumn{1}{c|}{\textbf{Opções Simplificadas}} & \multicolumn{1}{c|}{\textbf{Feature}} \\
+\hline
+\endfirsthead
+
+\hline
+\rowcolor{gray} \multicolumn{1}{|c|}{\textbf{Questionamento}} & \multicolumn{1}{c|}{\textbf{Tipo}} & \multicolumn{1}{c|}{\textbf{Opções Simplificadas}} & \multicolumn{1}{c|}{\textbf{Feature}} \\
+\hline
+\endhead
+
+Qual gênero você se identifica?
+  & Seleção única
+  & Masculino;
+Feminino;
+Outro;
+  & \seqsplit{gender} \\
+\hline
+
+ Me sinto excluído(a) em conversas sobre tecnologia. 
+  & Seleção única
+  & Escala likert
+  & \seqsplit{feelingExcludedTech} \\
+\hline
+
+ Já deixei de participar de alguma atividade por achar que não era comum para o gênero com o qual me identifico.
+  & Seleção única 
+  & Escala likert
+  & \seqsplit{activityGenderRestriction} \\
+\hline
+
+ Na sua opinião, existem profissões que são mais adequadas para homens e outras para mulheres?
+  & Seleção única
+  & Escala likert
+  & \seqsplit{professionsByGenderOpinion} \\
+\hline
+
+ De modo geral, ao longo da sua trajetória escolar, você sentia que seus professores valorizavam seu desempenho?
+  & Seleção única
+  & Sim, a maioria valorizava;
+
+Alguns valorizavam;
+
+Neutro;
+
+Poucos valorizavam;
+
+Desempenho ignorado
+    & \seqsplit{teacherPerformanceValue}\\
+\hline
+
+ Antes de entrar no ensino superior, você se interessava por
+                    disciplinas da área de exatas?
+  & Seleção única
+  & Muito interesse;
+
+Algum interesse;
+
+Pouco interesse;
+
+Nenhum interesse
+  & \seqsplit{preCollegeExactInterestLevel} \\
+\hline
+
+ Minha familía me incentiva mais a continuar meus estudos do que a começar a trabalhar logo.
+  & Seleção única
+  & Escala likert
+  & \seqsplit{familyStudyIncentive} \\
+\hline
+
+ Tenho interesse em me tornar um(a) profissional nas áreas de ciência, engenharia ou tecnologia.
+  & Seleção única
+  & Escala likert
+  & \seqsplit{stemCareerInterest} \\
+\hline
+
+ Durante sua infância e adolescência, você sentia que tinha
+                    tempo e condições para praticar seus hobbies e atividades de
+                    interesse pessoal?
+  & Seleção única
+  & Sim;
+
+Às vezes;
+
+Raramente;
+
+Não
+  & \seqsplit{childhoodHobbiesTime} \\
+\hline
+Você já sentiu, em algum momento, que as áreas de ciência,
+                    tecnologia, engenharia ou matemática (STEM) não eram para
+                    você?
+  & Seleção única
+  & Sim;
+Não;
+
+Nunca pensei sobre;
+  & \seqsplit{feltSTEMNotForMeEver} \\
+\hline
+
+ Os professores das ciências exatas que já admirei, em sua
+                    maioria, são:
+  & Seleção única
+  & Masculino;
+Feminino;
+
+Ambos;
+Nenhum;
+  & \seqsplit{admiredExactTeachersGender} \\
+\hline
+
+
+Na sua experiência escolar, quem você percebia demonstrar
+                    mais interesse por disciplinas da área de exatas (como
+                    matemática, física, química ou tecnologia)?
+  & Seleção única
+  & Meninas;
+Meninos;
+
+Não observo diferença;
+  & \seqsplit{schoolExactInterestByGender} \\
+\hline
+
+De que forma sua família valorizava seu desempenho escolar
+                    durante sua trajetória na educação básica?
+  & Seleção única
+  & Muito;
+  Moderadamente;
+  Eventualmente;
+  Não demonstrava interesse;
+  Não valorizava
+  & \seqsplit{familySchoolPerformanceValue} \\
+
+\hline
+
+Você já teve interesse em seguir uma carreira na área de
+                    STEM (Ciência, Tecnologia, Engenharia ou Matemática)?
+  & Seleção única
+  & Sim;
+  Não;
+  Não tenho certeza;
+  & \seqsplit{stemCareerEverInterest} \\
+
+\hline
+
+
+Me sinto excluído(a) em conversas sobre assuntos de exatas (física, matemática, química)
+  & Seleção única
+  & Escala likert
+  & \seqsplit{feelingExcludedExact} \\
+\hline
+
+\end{longtable}
+\end{center}
+
+
+
+
+
+\clearpage
+\section*{Apêndice B: Tabelas de resultados dos clusters geral}\label{apendiceB}
+%====================================================================
+% Tabela 1 — feelingExcludedTech
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{feelingExcludedTech} por cluster}
+\label{tab:feelingExcludedTech}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.33} & \textbf{0.66} & \textbf{1.00} \\
+  \hline
+  1 & 3 & 13 & 8 & 1 \\
+  \hline
+  2 & 9 & 24 & 21 & 9 \\
+  \hline
+\end{tabular}
+\end{table}
+
+
+%====================================================================
+% Tabela 2 — activityGenderRestriction
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{activityGenderRestriction} por cluster}
+\label{tab:activityGenderRestriction}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.25} & \textbf{0.50} & \textbf{0.75} & \textbf{1.00} \\
+  \hline
+  1 & 8 & 8 & 5 & 3 & 1 \\
+  \hline
+  2 & 14 & 27 & 10 & 8 & 4 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 3 — professionsByGenderOpinion
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{professionsByGenderOpinion} por cluster}
+\label{tab:professionsByGenderOpinion}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.25} & \textbf{0.50} & \textbf{0.75} & \textbf{1.00} \\
+  \hline
+  1 & 16 & 5 & 4 & 0 & 0 \\
+  \hline
+  2 & 27 & 14 & 6 & 12 & 4 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 4 — feltSTEMNotForMeEver
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{feltSTEMNotForMeEver} por cluster}
+\label{tab:feltSTEMNotForMeEver}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.0} & \textbf{0.5} & \textbf{1.0} \\
+  \hline
+  1 & 18 & 7 & 0 \\
+  \hline
+  2 & 0 & 6 & 57 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 5 — stemCareerInterest
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{stemCareerInterest} por cluster}
+\label{tab:stemCareerInterest}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.25} & \textbf{0.50} & \textbf{0.75} & \textbf{1.00} \\
+  \hline
+  1 & 0 & 0 & 1 & 7 & 17 \\
+  \hline
+  2 & 1 & 3 & 4 & 30 & 25 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 6 — admiredExactTeachersGender
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{admiredExactTeachersGender} por cluster}
+\label{tab:admiredExactTeachersGender}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.33} & \textbf{0.66} & \textbf{1.00} \\
+  \hline
+  1 & 6 & 4 & 14 & 1 \\
+  \hline
+  2 & 24 & 12 & 19 & 8 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 7 — schoolExactInterestByGender
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{schoolExactInterestByGender} por cluster}
+\label{tab:schoolExactInterestByGender}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.0} & \textbf{0.5} & \textbf{1.0} \\
+  \hline
+  1 & 5 & 14 & 6 \\
+  \hline
+  2 & 5 & 42 & 16 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 8 — familySchoolPerformanceValue
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição da feature \textit{familySchoolPerformanceValue} por cluster}
+\label{tab:familySchoolPerformanceValue}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{0.00} & \textbf{0.33} & \textbf{0.66} & \textbf{1.00} \\
+  \hline
+  1 & 9 & 10 & 5 & 1 \\
+  \hline
+  2 & 28 & 26 & 5 & 4 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 9 — Tamanho de cada Cluster
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Tamanho de cada cluster}
+\label{tab:clusterSize}
+\centering\footnotesize%
+\begin{tabular}{|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{Quantidade} \\
+  \hline
+  1 & 25 \\
+  \hline
+  2 & 63 \\
+  \hline
+\end{tabular}
+\end{table}
+
+%====================================================================
+% Tabela 10 — Distribuição de Gênero por Cluster
+%====================================================================
+\begin{table}[H]
+\centering
+\caption{Distribuição de gênero por cluster}
+\label{tab:genderByCluster}
+\centering\footnotesize%
+\begin{tabular}{|c|c|c|}
+  \hline
+  \rowcolor{gray} \textbf{Cluster} & \textbf{Feminino (0)} & \textbf{Masculino (1)} \\
+  \hline
+  1 & 4 & 21 \\
+  \hline
+  2 & 24 & 39 \\
+  \hline
+\end{tabular}
+\end{table}
+
+
+\clearpage
+\section*{Apêndice C: Tabelas de tradução de features}\label{apendiceC}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável feelingExcludedTech}
+  \label{tab:traducao_feelingExcludedTech}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.33 \\
+    \hline
+    3 & 2 & 0.67 \\
+    \hline
+    4 & 3 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável activityGenderRestriction}
+  \label{tab:traducao_activityGenderRestriction}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.25 \\
+    \hline
+    3 & 2 & 0.50 \\
+    \hline
+    4 & 3 & 0.75 \\
+    \hline
+    5 & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável professionsByGenderOpinion}
+  \label{tab:traducao_professionsByGenderOpinion}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.25 \\
+    \hline
+    3 & 2 & 0.50 \\
+    \hline
+    4 & 3 & 0.75 \\
+    \hline
+    5 & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável feltSTEMNotForMeEver}
+  \label{tab:traducao_feltSTEMNotForMeEver}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    nao-nunca-senti & 0 & 0.00 \\
+    \hline
+    nunca-pensei & 1 & 0.50 \\
+    \hline
+    sim-ja-senti & 2 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável stemCareerInterest}
+  \label{tab:traducao_stemCareerInterest}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.25 \\
+    \hline
+    3 & 2 & 0.50 \\
+    \hline
+    4 & 3 & 0.75 \\
+    \hline
+    5 & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável admiredExactTeachersGender}
+  \label{tab:traducao_admiredExactTeachersGender}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    ambos & 0 & 0.00 \\
+    \hline
+    feminino & 1 & 1.00 \\
+    \hline
+    masculino & 2 & 2.00 \\
+    \hline
+    nenhum & 3 & 3.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável schoolExactInterestByGender}
+  \label{tab:traducao_schoolExactInterestByGender}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    meninas & 0 & 0.00 \\
+    \hline
+    meninos & 1 & 1.00 \\
+    \hline
+    nao-diferenca & 2 & 2.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável familySchoolPerformanceValue}
+  \label{tab:traducao_familySchoolPerformanceValue}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    nao-demonstrava-interesse & 0 & 0.00 \\
+    \hline
+    valorizava-eventualmente & 1 & 0.33 \\
+    \hline
+    valorizava-moderadamente & 2 & 0.67 \\
+    \hline
+    valorizava-muito & 3 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável feelingExcludedExact}
+  \label{tab:traducao_feelingExcludedExact}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.25 \\
+    \hline
+    3 & 2 & 0.50 \\
+    \hline
+    4 & 3 & 0.75 \\
+    \hline
+    5 & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável stemCareerEverInterest}
+  \label{tab:traducao_stemCareerEverInterest}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    nao & 0 & 0.00 \\
+    \hline
+    nao-tenho-certeza & 1 & 0.50 \\
+    \hline
+    sim & 2 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável childhoodHobbiesTime}
+  \label{tab:traducao_childhoodHobbiesTime}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    as-vezes & 0 & 0.00 \\
+    \hline
+    nao-raremente & 1 & 0.33 \\
+    \hline
+    raramente-responsabilidades & 2 & 0.67 \\
+    \hline
+    sim-tempo-apoio & 3 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável familyStudyIncentive}
+  \label{tab:traducao_familyStudyIncentive}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    1 & 0 & 0.00 \\
+    \hline
+    2 & 1 & 0.25 \\
+    \hline
+    3 & 2 & 0.50 \\
+    \hline
+    4 & 3 & 0.75 \\
+    \hline
+    5 & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável preCollegeExactInterestLevel}
+  \label{tab:traducao_preCollegeExactInterestLevel}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    algum-interesse & 0 & 0.00 \\
+    \hline
+    muito-interesse & 1 & 0.33 \\
+    \hline
+    nenhum-interesse & 2 & 0.67 \\
+    \hline
+    pouco-interesse & 3 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Tabela de tradução da variável teacherPerformanceValue}
+  \label{tab:traducao_teacherPerformanceValue}
+  \centering\footnotesize%
+  \begin{tabular}{|c|c|c|}
+    \hline
+    \rowcolor{gray} \textbf{Valor Original} & \textbf{Codificado} & \textbf{Normalizado} \\
+    \hline
+    alguns-valorizavam & 0 & 0.00 \\
+    \hline
+    desempenho-ignorado & 1 & 0.25 \\
+    \hline
+    maioria-valorizava & 2 & 0.50 \\
+    \hline
+    poucos-valorizavam & 3 & 0.75 \\
+    \hline
+    tratavam-neutro & 4 & 1.00 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+
+
+
+
+\clearpage
+\section*{Apêndice D: Repositórios e Materiais Complementares}\label{apendiceD}
+
+Este apêndice apresenta os links para os materiais complementares desenvolvidos ao longo do trabalho, incluindo o repositório com todas as análises realizadas e o site construído para apresentar mulheres cientistas.
+
+\section*{Repositório do Projeto}
+O repositório contém todas as análises conduzidas neste trabalho, incluindo preparação dos dados, formação dos clusters, aplicação do Random Forest, cálculo dos valores SHAP, bem como os códigos utilizados para geração dos gráficos e demais procedimentos metodológicos.
+
+\begin{itemize}
+    \item \textbf{Repositório GitHub:}\\
+    \url{https://github.com/SamCatarina/analises-mapeamento-perfis}
+\end{itemize}
+
+\section*{Site sobre Mulheres Cientistas}
+O site desenvolvido apresenta mulheres científicas organizadas por áreas e subáreas de atuação, destacando seus principais trabalhos, contribuições e informações relevantes.
+
+\begin{itemize}
+    \item \textbf{Site Mulheres na Ciência:}\\
+    \url{https://samcatarina.github.io/MulheresNaCiencia/#/}
+\end{itemize}
+
+
+
+%====================================================================
+
+
+%====================================================================
+
+
+\end{document}
